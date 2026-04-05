@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diagnosis — CMH Clinical Methods</title>
+  <meta name="description" content="How to formulate a provisional diagnosis, build differentials, choose investigations, and present a management plan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/config.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/inner.css" />
+  <style>
+    .step-list { list-style: none; display: flex; flex-direction: column; gap: var(--sp-3); margin-bottom: var(--sp-4); counter-reset: steps; }
+    .step-list li { counter-increment: steps; display: flex; gap: var(--sp-3); padding: var(--sp-3) var(--sp-4); background: var(--color-surface-2); border-radius: var(--r-lg); border: 1px solid var(--color-border); font-size: var(--text-sm); line-height: 1.65; }
+    .step-list li::before { content: counter(steps); display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; min-width: 26px; background: var(--brand-primary); color: white; border-radius: var(--r-full); font-weight: 700; font-size: var(--text-xs); flex-shrink: 0; margin-top: 1px; }
+  </style>
+</head>
+<body>
+
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="#1e3a5f"/><path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="18" cy="18" r="2" fill="#22d3ee"/></svg>
+      <span class="logo-text"><span class="logo-title">CMH Clinical Methods</span><span class="logo-sub">Pediatrics &amp; Neonatology · Multan</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html"       class="nav-link">Home</a>
+      <a href="history.html"     class="nav-link">History</a>
+      <a href="examination.html" class="nav-link">Examination</a>
+      <a href="diagnosis.html"   class="nav-link active">Diagnosis</a>
+      <a href="osce.html"        class="nav-link">OSCE Prep</a>
+      <a href="neonatal.html"    class="nav-link">Neonatal</a>
+      <a href="downloads.html"   class="nav-link">Downloads</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav"><a href="index.html" class="nav-link">Home</a><a href="history.html" class="nav-link">History</a><a href="examination.html" class="nav-link">Examination</a><a href="diagnosis.html" class="nav-link active">Diagnosis</a><a href="osce.html" class="nav-link">OSCE Prep</a><a href="neonatal.html" class="nav-link">Neonatal</a><a href="downloads.html" class="nav-link">Downloads</a></nav>
+
+<main class="main-content">
+
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Diagnosis Framework</span></nav>
+      <h1>Diagnosis Framework</h1>
+      <p>How to formulate a provisional diagnosis, build differentials, choose investigations, and present a management plan.</p>
+    </div>
+  </div>
+
+  <section class="section-sm">
+    <div class="container">
+
+      <!-- Toolbar -->
+      <div class="toolbar fade-in">
+        <div class="search-box">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" clip-rule="evenodd"/></svg>
+          <input type="text" class="search-input" id="diagSearch" placeholder="Search topics…" oninput="filterTopics('diagSearch','diagGrid')" />
+        </div>
+        <div class="filter-pills">
+          <button class="pill active" data-group="diagGrid" data-cat="all">All</button>
+          <button class="pill" data-group="diagGrid" data-cat="provisional">Provisional</button>
+          <button class="pill" data-group="diagGrid" data-cat="differentials">Differentials</button>
+          <button class="pill" data-group="diagGrid" data-cat="investigations">Investigations</button>
+          <button class="pill" data-group="diagGrid" data-cat="management">Management</button>
+        </div>
+      </div>
+
+      <!-- EDIT CONTENT BELOW -->
+      <div class="topics-grid" id="diagGrid">
+
+        <!-- TOPIC 1: Provisional Diagnosis -->
+        <article class="topic-card open fade-in" id="provisional-diagnosis" data-cat="provisional" data-title="provisional diagnosis formulation clinical reasoning hypothesis working diagnosis">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-diagnosis">Provisional</span></div>
+            <h2 class="topic-title">Provisional Diagnosis — How to Formulate</h2>
+            <p class="topic-intro">A provisional diagnosis is your best single explanation for the clinical findings at the time of assessment. It should be based on the most likely cause given the history, examination, and epidemiology. It is NOT a guess — it is an evidence-based working hypothesis.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="true">
+            Full Notes
+            <svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+          </button>
+          <div class="topic-body">
+            <h4>The Formulation Framework</h4>
+            <ol class="step-list">
+              <li>Identify the core problem: What is the single most important symptom or finding? (e.g. "This is a 6-month-old with respiratory distress and wheeze")</li>
+              <li>Identify key supporting features from history: age, onset, duration, associated symptoms, risk factors, vaccination status, family history</li>
+              <li>Identify key findings from examination: vital signs, growth, specific system findings</li>
+              <li>Apply clinical reasoning: Which single diagnosis best fits ALL the features? Use pattern recognition + probabilistic thinking.</li>
+              <li>State the provisional diagnosis clearly: "My provisional diagnosis is [condition] because [2–3 key supporting features]."</li>
+            </ol>
+
+            <h4>Common Mistakes to Avoid</h4>
+            <ul class="clin-list">
+              <li>Stating an investigation (e.g. "chest X-ray") as a diagnosis</li>
+              <li>Using vague terms ("chest infection", "fever") without a specific diagnosis</li>
+              <li>Ignoring features that don't fit — these are your clues to revision</li>
+              <li>Confusing a syndrome (e.g. "nephrotic syndrome") with a diagnosis — always give the underlying cause if known</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TOPIC 2: Differential Diagnosis -->
+        <article class="topic-card fade-in" id="differential-diagnosis" data-cat="differentials" data-title="differential diagnosis ranked list VITAMIN CD surgical sieve differentials">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-diagnosis">Differentials</span></div>
+            <h2 class="topic-title">Differential Diagnosis — Building the List</h2>
+            <p class="topic-intro">A differential diagnosis is a ranked list of conditions that could explain the clinical picture. It is not a brainstorm — it is a systematic, ranked list with the most likely first.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>How to Build a Differential List</h4>
+            <ul class="clin-list">
+              <li>Start with your provisional diagnosis (most likely) — rank it first</li>
+              <li>Add 2–3 other common conditions that could explain the same presentation</li>
+              <li>Add 1 serious condition that must be excluded (even if less likely)</li>
+              <li>Add 1 rare but important condition (if relevant red flags present)</li>
+              <li>Rank by: (1) likelihood, (2) treatability, (3) seriousness if missed</li>
+            </ul>
+
+            <h4>Surgical Sieve — VITAMIN CD</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Letter</th><th>Category</th><th>Examples in Pediatrics</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>V</strong></td><td>Vascular</td><td>Kawasaki disease, vasculitis, coarctation</td></tr>
+                  <tr><td><strong>I</strong></td><td>Infective / Inflammatory</td><td>Pneumonia, meningitis, septic arthritis, IBD</td></tr>
+                  <tr><td><strong>T</strong></td><td>Traumatic</td><td>NAI, accidental injury, foreign body</td></tr>
+                  <tr><td><strong>A</strong></td><td>Autoimmune / Allergic</td><td>JIA, SLE, anaphylaxis, asthma</td></tr>
+                  <tr><td><strong>M</strong></td><td>Metabolic / Malnutrition</td><td>DKA, hypothyroidism, rickets, malnutrition</td></tr>
+                  <tr><td><strong>I</strong></td><td>Idiopathic / Iatrogenic</td><td>Idiopathic epilepsy, drug side effects</td></tr>
+                  <tr><td><strong>N</strong></td><td>Neoplastic</td><td>Leukaemia, nephroblastoma, CNS tumours</td></tr>
+                  <tr><td><strong>C</strong></td><td>Congenital</td><td>CHD, metabolic disorders, chromosomal</td></tr>
+                  <tr><td><strong>D</strong></td><td>Degenerative / Drugs</td><td>Storage disorders, drug toxicity</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h4>Differentiating Features of Difficult Diagnoses</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Pair</th><th>Key Differentiating Features</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Viral Meningitis vs TBM</strong></td><td>Viral: acute onset, rapid improvement. TBM: chronic onset (days–weeks), weight loss, atypical picture, failure to improve quickly, high CSF protein, low glucose</td></tr>
+                  <tr><td><strong>Asthma vs Bronchiolitis</strong></td><td>Bronchiolitis: age &lt;2 years, first episode, preceding URTI, no response to bronchodilators. Asthma: &gt;2 years, recurrent episodes, family history, responds to salbutamol</td></tr>
+                  <tr><td><strong>Coeliac vs Cow's Milk Protein Allergy</strong></td><td>CMPA: onset in first year, immediate or delayed reaction, improves on exclusion. Coeliac: onset with gluten introduction, chronic diarrhoea, failure to thrive, positive serology (anti-TTG)</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </article>
+
+        <!-- TOPIC 3: Investigations -->
+        <article class="topic-card fade-in" id="investigations" data-cat="investigations" data-title="investigations choosing justifying logical sequence tiers bedside routine targeted">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-diagnosis">Investigations</span></div>
+            <h2 class="topic-title">Investigations — Choosing and Justifying</h2>
+            <p class="topic-intro">Investigations confirm or refute your clinical diagnosis. Never order a test unless you can explain why you ordered it and how the result will change your management. Investigations follow the clinical assessment — they do not replace it.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>The Logical Sequence</h4>
+            <ol class="step-list">
+              <li>Confirm the provisional diagnosis: What single test will confirm your most likely diagnosis? (e.g. throat swab for GAS, CXR for pneumonia)</li>
+              <li>Exclude serious differentials: What test will reassure you the dangerous diagnosis is not present? (e.g. LP for meningitis)</li>
+              <li>Assess severity and complications: FBC, CRP, U&amp;E, LFTs — assess disease burden and organ involvement</li>
+              <li>Guide treatment: Sensitivity for antibiotic choice; glucose before insulin; TFTs before thyroid treatment</li>
+              <li>Baseline before treatment: e.g. RFTs before aminoglycosides; LFTs before methotrexate</li>
+            </ol>
+
+            <h4>Investigation Tiers</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Tier</th><th>Tests</th><th>Use When</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Tier 1 — Bedside</strong></td><td>Blood glucose, SpO₂, urine dipstick, urine pregnancy test (adolescents)</td><td>Every patient</td></tr>
+                  <tr><td><strong>Tier 2 — Routine</strong></td><td>FBC, CRP, U&amp;E, creatinine, LFTs, blood culture, urine culture, CXR</td><td>Sick/admitted child</td></tr>
+                  <tr><td><strong>Tier 3 — Targeted</strong></td><td>LP, echo, CT/MRI, metabolic screen, genetic testing</td><td>Specific clinical indication</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout callout-info">
+              <svg class="callout-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+              <div class="callout-body"><strong>LMIC Context</strong> In LMIC settings (including CMH Multan), availability of investigations varies. Always prioritise clinical assessment. If a test is not available, document this and make clinical decisions based on available information.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- TOPIC 4: Management Plan -->
+        <article class="topic-card fade-in" id="management-plan" data-cat="management" data-title="management plan ABCDE framework drugs treatment stabilisation monitoring follow-up">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-diagnosis">Management</span></div>
+            <h2 class="topic-title">Management Plan — The ABCDE Framework</h2>
+            <p class="topic-intro">A management plan presented without a structure loses marks and misses important elements. Always follow a logical sequence. The examiner is looking for prioritisation — not just a list of drugs.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>Management Framework</h4>
+            <ol class="step-list">
+              <li>Immediate stabilisation (A-B-C-D): Airway, Breathing, Circulation, Disability (GCS). Treat shock, hypoxia, hypoglycaemia, seizures FIRST before everything else.</li>
+              <li>Specific treatment: Drug treatment for the confirmed diagnosis (use generic names, correct doses for weight). Give duration and route.</li>
+              <li>Supportive care: Fluid management, nutrition support (NGT/IV if cannot feed), analgesia, antipyretics, positioning.</li>
+              <li>Monitoring: Which parameters, how often. Vital signs frequency, fluid balance charts, glucose monitoring, drug levels.</li>
+              <li>Investigations (if not yet done): Cultures before antibiotics; imaging; specific tests.</li>
+              <li>Prevention of complications: DVT prophylaxis (older children), pressure care, physiotherapy, eye care.</li>
+              <li>Family counselling and education: Explain diagnosis and treatment in simple terms. Prognosis. Signs that should prompt urgent review.</li>
+              <li>Follow-up and discharge criteria: When is it safe to discharge? What follow-up is needed?</li>
+            </ol>
+
+            <h4>Drug Prescription — Key Rules</h4>
+            <ul class="clin-list">
+              <li>Always use generic (INN) drug names</li>
+              <li>Always calculate dose per kg body weight</li>
+              <li>State: drug name, dose (mg/kg), route (IV/oral/IM), frequency, duration</li>
+              <li>Always check for: drug allergies, renal/hepatic dose adjustment, interactions</li>
+              <li>Flag if IV to oral switch is appropriate (reduces line complications and cost)</li>
+            </ul>
+          </div>
+        </article>
+
+      </div><!-- end topics-grid -->
+      <div class="no-results" id="diagNoResults" style="display:none">No topics match your search.</div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="index.html" class="logo"><svg class="logo-mark" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="rgba(255,255,255,0.15)"/><path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="18" cy="18" r="2" fill="#22d3ee"/></svg><span class="logo-text"><span class="logo-title">CMH Clinical Methods</span><span class="logo-sub">Pediatrics &amp; Neonatology</span></span></a><p>CMH Multan — Department of Pediatrics.</p></div>
+      <div class="footer-col"><h4>Sections</h4><ul><li><a href="history.html">History Taking</a></li><li><a href="examination.html">Examination</a></li><li><a href="diagnosis.html">Diagnosis</a></li><li><a href="osce.html">OSCE Prep</a></li></ul></div>
+      <div class="footer-col"><h4>Resources</h4><ul><li><a href="neonatal.html">Neonatal</a></li><li><a href="downloads.html">Downloads</a></li></ul></div>
+      <div class="footer-col"><h4>Guidelines</h4><ul><li><a href="https://www.aap.org" target="_blank" rel="noopener">AAP</a></li><li><a href="https://www.nice.org.uk" target="_blank" rel="noopener">NICE</a></li><li><a href="https://www.who.int" target="_blank" rel="noopener">WHO</a></li></ul></div>
+    </div>
+    <div class="footer-disclaimer"><strong style="color:rgba(255,255,255,0.75)">Educational Use Only.</strong> Not for direct clinical decision-making. Verify drug doses from current institutional guidelines.</div>
+    <div class="footer-bottom"><span>© 2026 CMH Multan Pediatrics. Dr. Muhammad Faisal, Consultant Neonatologist &amp; HoD.</span></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script data-pplx-inline-edit>
+(function(){
+  if(window===window.top)return;
+  function inlineAll(orig,clone){
+    if(orig.nodeType!==1)return;
+    try{
+      var cs=getComputedStyle(orig);
+      var t='';
+      for(var i=0;i<cs.length;i++){t+=cs[i]+':'+cs.getPropertyValue(cs[i])+';';}
+      clone.style.cssText=t;
+    }catch(e){}
+    var oc=orig.children,cc=clone.children;
+    for(var j=0;j<oc.length&&j<cc.length;j++){inlineAll(oc[j],cc[j]);}
+  }
+  function stripExternal(clone){
+    var imgs=clone.querySelectorAll('img');
+    for(var i=0;i<imgs.length;i++){
+      var s=imgs[i].getAttribute('src');
+      if(s&&!s.startsWith('data:'))imgs[i].removeAttribute('src');
+    }
+    var all=clone.querySelectorAll('*');
+    for(var i=0;i<all.length;i++){
+      var st=all[i].style.cssText;
+      if(st&&st.indexOf('url(')>=0){
+        all[i].style.cssText=st.replace(/url\(["']?(?!data:)[^)"']*["']?\)/gi,'none');
+      }
+    }
+  }
+  window.addEventListener('message',function(e){
+    if(!e.data||e.data.type!=='INLINE_EDIT_CAPTURE_REQUEST')return;
+    var scrollX=window.scrollX||window.pageXOffset||0;
+    var scrollY=window.scrollY||window.pageYOffset||0;
+    var w=window.innerWidth,h=window.innerHeight;
+    try{
+      var clone=document.documentElement.cloneNode(true);
+      var rm=clone.querySelectorAll('script,link[rel="stylesheet"],style');
+      for(var i=0;i<rm.length;i++){rm[i].remove();}
+      inlineAll(document.documentElement,clone);
+      stripExternal(clone);
+      var html=new XMLSerializer().serializeToString(clone);
+      var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'">'
+        +'<foreignObject width="100%" height="100%">'
+        +'<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+w+'px;height:'+h+'px;overflow:hidden">'
+        +'<div style="transform:translate(-'+scrollX+'px,-'+scrollY+'px);transform-origin:top left">'
+        +html+'</div></div></foreignObject></svg>';
+      var svgUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+      var img=new Image();
+      img.onload=function(){
+        var c=document.createElement('canvas');c.width=w;c.height=h;
+        c.getContext('2d').drawImage(img,0,0);
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:c.toDataURL('image/png'),scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.onerror=function(){
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.src=svgUrl;
+    }catch(err){
+      window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+    }
+  });
+})();
+</script></body>
+</html>

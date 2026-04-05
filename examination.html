@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Examination — CMH Clinical Methods</title>
+  <meta name="description" content="Systematic examination framework for pediatric and neonatal patients. General inspection, vital signs, anthropometry, systems, and additional maneuvers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/config.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/inner.css" />
+  <style>
+    .step-list { list-style: none; display: flex; flex-direction: column; gap: var(--sp-3); margin-bottom: var(--sp-4); counter-reset: steps; }
+    .step-list li { counter-increment: steps; display: flex; gap: var(--sp-3); padding: var(--sp-3) var(--sp-4); background: var(--color-surface-2); border-radius: var(--r-lg); border: 1px solid var(--color-border); font-size: var(--text-sm); line-height: 1.65; }
+    .step-list li::before { content: counter(steps); display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; min-width: 26px; background: var(--brand-primary); color: white; border-radius: var(--r-full); font-weight: 700; font-size: var(--text-xs); flex-shrink: 0; margin-top: 1px; }
+  </style>
+</head>
+<body>
+
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="#1e3a5f"/><path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="18" cy="18" r="2" fill="#22d3ee"/></svg>
+      <span class="logo-text"><span class="logo-title">CMH Clinical Methods</span><span class="logo-sub">Pediatrics &amp; Neonatology · Multan</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html"       class="nav-link">Home</a>
+      <a href="history.html"     class="nav-link">History</a>
+      <a href="examination.html" class="nav-link active">Examination</a>
+      <a href="diagnosis.html"   class="nav-link">Diagnosis</a>
+      <a href="osce.html"        class="nav-link">OSCE Prep</a>
+      <a href="neonatal.html"    class="nav-link">Neonatal</a>
+      <a href="downloads.html"   class="nav-link">Downloads</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav"><a href="index.html" class="nav-link">Home</a><a href="history.html" class="nav-link">History</a><a href="examination.html" class="nav-link active">Examination</a><a href="diagnosis.html" class="nav-link">Diagnosis</a><a href="osce.html" class="nav-link">OSCE Prep</a><a href="neonatal.html" class="nav-link">Neonatal</a><a href="downloads.html" class="nav-link">Downloads</a></nav>
+
+<main class="main-content">
+
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Clinical Examination</span></nav>
+      <h1>Clinical Examination</h1>
+      <p>Systematic examination framework for pediatric and neonatal patients. General inspection, vital signs, anthropometry, systems, and additional maneuvers.</p>
+    </div>
+  </div>
+
+  <section class="section-sm">
+    <div class="container">
+
+      <!-- Toolbar -->
+      <div class="toolbar fade-in">
+        <div class="search-box">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" clip-rule="evenodd"/></svg>
+          <input type="text" class="search-input" id="examSearch" placeholder="Search topics…" oninput="filterTopics('examSearch','examGrid')" />
+        </div>
+        <div class="filter-pills">
+          <button class="pill active" data-group="examGrid" data-cat="all">All</button>
+          <button class="pill" data-group="examGrid" data-cat="framework">Framework</button>
+          <button class="pill" data-group="examGrid" data-cat="anthropometry">Anthropometry</button>
+          <button class="pill" data-group="examGrid" data-cat="systems">Systems</button>
+          <button class="pill" data-group="examGrid" data-cat="maneuvers">Maneuvers</button>
+        </div>
+      </div>
+
+      <!-- EDIT CONTENT BELOW -->
+      <div class="topics-grid" id="examGrid">
+
+        <!-- TOPIC 1: General Examination Framework -->
+        <article class="topic-card open fade-in" id="general-framework" data-cat="framework" data-title="general examination framework inspection vital signs positioning exposure">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-exam">Framework</span></div>
+            <h2 class="topic-title">General Examination — The Framework</h2>
+            <p class="topic-intro">The examination begins before you touch the patient. General inspection from the end of the bed gives you more information than any other part of the examination.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="true">
+            Full Notes
+            <svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+          </button>
+          <div class="topic-body">
+            <h4>1. Exposure and Positioning</h4>
+            <p style="font-size:var(--text-sm);color:var(--color-text);line-height:1.65;margin-bottom:var(--sp-4);">Adequate exposure. Infant: fully undressed. Older child: appropriate. Position: supine (lying), sitting, or standing as required.</p>
+
+            <h4>2. General Inspection (from end of bed)</h4>
+            <ul class="clin-list">
+              <li>Posture (contractures, hemiplegic posture, decorticate/decerebrate)</li>
+              <li>Movements (voluntary, involuntary — tremor, choreoathetosis, myoclonus)</li>
+              <li>Respiratory pattern, cough, stridor, wheeze, grunting, hoarseness</li>
+              <li>Anthropometry (Wt/Ht — nutrition, muscle bulk, fat)</li>
+              <li>Consciousness, behaviour, speech</li>
+              <li>Colour — jaundice, pallor, cyanosis, plethora</li>
+              <li>Hydration</li>
+              <li>Facies, dysmorphism, skeletal abnormalities</li>
+              <li>Interventions — IV lines, oxygen, cannulae, central lines</li>
+            </ul>
+
+            <h4>3. Vital Signs</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Parameter</th><th>Normal Values</th><th>Technique</th><th>Significance</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Heart Rate</strong></td><td>Neonates 100–160, Infants 100–150, Children 70–120</td><td>Apical auscultation 1 minute</td><td>Tachycardia: fever/dehydration/shock/SVT. Bradycardia: hypoxia/raised ICP. SVT: 180–340 bpm</td></tr>
+                  <tr><td><strong>Respiratory Rate</strong></td><td>&lt;2m: 30–60, 2–12m: 25–50, 1–5y: 20–40, &gt;5y: 15–30</td><td>Count chest movements 1 minute</td><td>Tachypnoea = WHO criteria for pneumonia</td></tr>
+                  <tr><td><strong>Temperature</strong></td><td>36.5–37.5°C</td><td>Axillary (preferred in neonates)</td><td>Fever &gt;38°C; Hypothermia &lt;36.5°C</td></tr>
+                  <tr><td><strong>Blood Pressure</strong></td><td>Age-appropriate (systolic ≈ 70+2×age in years for 5th centile)</td><td>Correct cuff size (2/3 upper arm)</td><td>Hypertension: renal disease, coarctation. Hypotension: shock</td></tr>
+                  <tr><td><strong>Pulse character</strong></td><td>Collapsing: hyperthyroid/AR. Weak/absent femoral: coarctation</td><td>Compare radial with femoral</td><td>Radiofemoral delay = coarctation of aorta</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout callout-warning">
+              <svg class="callout-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+              <div class="callout-body"><strong>Cuff Size</strong> Correct cuff size is essential for accurate BP measurement. A cuff too small gives falsely high readings. The cuff bladder should cover 80% of the arm circumference.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- TOPIC 2: Anthropometry -->
+        <article class="topic-card fade-in" id="anthropometry-measurements" data-cat="anthropometry" data-title="anthropometry weight height length OFC head circumference MUAC Tanner staging">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-exam">Anthropometry</span></div>
+            <h2 class="topic-title">Anthropometry — Measurements and Plotting</h2>
+            <p class="topic-intro">Anthropometry must be performed on every child at every clinical encounter. Plot on WHO growth charts. Always calculate weight-for-age, height-for-age, and weight-for-height (or BMI in older children).</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>Measurements</h4>
+            <ul class="clin-list">
+              <li><strong>Weight:</strong> to nearest 10g in infants, 100g in children. Undress fully. Use calibrated scales.</li>
+              <li><strong>Length (&lt; 2 years):</strong> supine, two-person technique with infantometer. To nearest 0.1cm.</li>
+              <li><strong>Height (≥ 2 years):</strong> standing, no shoes, heels against wall. Stadiometer. To nearest 0.1cm.</li>
+              <li><strong>OFC (Head Circumference):</strong> measuring tape over occiput and supraorbital ridges (1 inch above glabella anteriorly). Maximum of 3 measurements.</li>
+              <li><strong>Mid-arm circumference (MUAC):</strong> left arm, midpoint between acromion and olecranon. &lt;115mm = SAM in 6m–5y. 115–125mm = MAM.</li>
+              <li><strong>Chest circumference:</strong> at substernal notch in mid-inspiration. Normally equals OFC at 4 months.</li>
+            </ul>
+
+            <h4>OFC Reference Values (approximate)</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Age</th><th>Normal OFC</th></tr></thead>
+                <tbody>
+                  <tr><td>Birth</td><td>33–37 cm</td></tr>
+                  <tr><td>1 year</td><td>44–47 cm</td></tr>
+                  <tr><td>2 years</td><td>47–49 cm</td></tr>
+                  <tr><td>3 years</td><td>48–50 cm</td></tr>
+                  <tr><td>6 years</td><td>50–52 cm</td></tr>
+                  <tr><td>Adult</td><td>54–58 cm</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h4>Tanner Staging</h4>
+            <ul class="clin-list">
+              <li>Assess pubertal stage in all children &gt; 8 years. Document breast stage (females B1–B5), pubic hair (PH1–PH5), and testicular volume (males, using Prader orchidometer). Essential for evaluating precocious or delayed puberty.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TOPIC 3: Microcephaly -->
+        <article class="topic-card fade-in" id="microcephaly-assessment" data-cat="anthropometry" data-title="microcephaly head shape craniosynostosis TORCH OFC small head">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-exam">Anthropometry</span></div>
+            <h2 class="topic-title">Microcephaly — Assessment</h2>
+            <p class="topic-intro">OFC more than 2 SD below the mean for age and sex. May be primary (genetic/structural) or secondary (acquired). Always examine the head shape carefully.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>Causes</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Category</th><th>Causes</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Craniosynostosis</strong></td><td>Premature fusion of sutures. Shape depends on which suture. Refer to neurosurgery.</td></tr>
+                  <tr><td><strong>Microencephaly</strong></td><td>Small brain. TORCH infections (CMV most common), Zika, chromosomal (Edwards, Cri-du-chat, De Lange, Rubinstein-Taybi, Smith-Lemli-Opitz).</td></tr>
+                  <tr><td><strong>Neurodegenerative</strong></td><td>Progressive microcephaly with loss of skills — Krabbe, Alpers, Aicardi, Incontinentia pigmenti.</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h4>Head Shape Assessment</h4>
+            <ul class="clin-list">
+              <li>Inspect shape: craniosynostosis → ridging along fused suture; scaphocephaly (sagittal suture) = elongated AP diameter</li>
+              <li>Sloping forward = familial</li>
+              <li>Inspect and palpate all sutures and fontanelles</li>
+              <li>Transillumination if indicated</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TOPIC 4: Cardiovascular Examination -->
+        <article class="topic-card fade-in" id="cardiovascular-examination" data-cat="systems" data-title="cardiovascular examination heart murmur auscultation palpation pulses cyanosis clubbing">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-exam">Systems</span></div>
+            <h2 class="topic-title">Cardiovascular Examination</h2>
+            <p class="topic-intro">Always auscultate before palpating in infants — they become upset with handling. Compare upper and lower limb pulses in every child.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>Inspection</h4>
+            <ul class="clin-list">
+              <li>Central cyanosis (tongue, mucous membranes)</li>
+              <li>Peripheral cyanosis</li>
+              <li>Pallor</li>
+              <li>Oedema (periorbital in infants, ankle in older children)</li>
+              <li>Respiratory distress</li>
+              <li>Clubbing (congenital cyanotic HD, SBE)</li>
+              <li>Visible precordial pulsations</li>
+              <li>Surgical scars</li>
+            </ul>
+
+            <h4>Palpation</h4>
+            <ul class="clin-list">
+              <li>Apex beat — location (displaced = cardiomegaly or mediastinal shift)</li>
+              <li>Heaves (left parasternal = RV, apical = LV)</li>
+              <li>Thrills</li>
+              <li>Femoral pulses — compare with radial; weak/absent = coarctation</li>
+              <li>All peripheral pulses</li>
+              <li>Liver — palpate for hepatomegaly (CCF)</li>
+            </ul>
+
+            <h4>Auscultation — Murmur Characterisation</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Feature</th><th>What to Note</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Timing</strong></td><td>Systolic / Diastolic / Continuous (machinery = PDA)</td></tr>
+                  <tr><td><strong>Location</strong></td><td>Loudest area (aortic/pulmonary/mitral/tricuspid)</td></tr>
+                  <tr><td><strong>Radiation</strong></td><td>To axilla (MR), to neck (AS), to back (PS/CoA)</td></tr>
+                  <tr><td><strong>Grade</strong></td><td>I–VI (I = barely audible, VI = audible without stethoscope)</td></tr>
+                  <tr><td><strong>Character</strong></td><td>Harsh (AS), blowing (MR), musical</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout callout-info">
+              <svg class="callout-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+              <div class="callout-body"><strong>Innocent Murmurs</strong> Innocent murmurs are common in children. Features: soft (grade I–II), systolic only, no radiation, no associated symptoms, normal heart sounds, normal ECG/CXR.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- TOPIC 5: Respiratory Examination -->
+        <article class="topic-card fade-in" id="respiratory-examination" data-cat="systems" data-title="respiratory examination wheeze crepitations recession grunting stridor auscultation percussion">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-exam">Systems</span></div>
+            <h2 class="topic-title">Respiratory Examination</h2>
+            <p class="topic-intro">Respiratory examination in infants is different from adults. The compliant chest wall makes subcostal and intercostal recessions more prominent. Observe breathing pattern from across the room first.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>Signs of Respiratory Distress</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Sign</th><th>Description</th><th>Significance</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Subcostal recession</strong></td><td>Inward movement below ribs on inspiration</td><td>Commonest sign — increased respiratory effort</td></tr>
+                  <tr><td><strong>Intercostal recession</strong></td><td>Inward movement between ribs</td><td>Moderate–severe distress</td></tr>
+                  <tr><td><strong>Tracheal tug</strong></td><td>Downward movement of trachea</td><td>Severe upper airway obstruction</td></tr>
+                  <tr><td><strong>Nasal flaring</strong></td><td>Widening of nostrils</td><td>Increased respiratory effort</td></tr>
+                  <tr><td><strong>Grunting</strong></td><td>Forced expiration against partially closed glottis</td><td>Alveolar disease — RDS, pneumonia, TTN</td></tr>
+                  <tr><td><strong>Head bobbing</strong></td><td>Neck flexion with each breath</td><td>Severe distress in infants</td></tr>
+                  <tr><td><strong>Stridor</strong></td><td>Inspiratory noise</td><td>Upper airway obstruction — croup, foreign body, epiglottitis</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h4>Percussion and Auscultation</h4>
+            <ul class="clin-list">
+              <li>Percussion: dull = consolidation/effusion; hyperresonant = pneumothorax/hyperinflation</li>
+              <li>Breath sounds: reduced = pleural effusion/collapse/pneumothorax</li>
+              <li>Wheeze: expiratory, polyphonic = asthma/bronchiolitis; monophonic = foreign body (fixed, unilateral)</li>
+              <li>Crepitations: fine = alveolar (pneumonia, pulmonary oedema); coarse = bronchial secretions</li>
+              <li>Bronchial breathing: harsh, tubular = consolidation</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TOPIC 6: Abdominal Examination -->
+        <article class="topic-card fade-in" id="abdominal-examination" data-cat="systems" data-title="abdominal examination liver spleen kidneys palpation ascites distension organomegaly">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-exam">Systems</span></div>
+            <h2 class="topic-title">Abdominal Examination</h2>
+            <p class="topic-intro">Always warm your hands. Start with light palpation away from the area of pain. Observe the child's face during palpation — not your hands.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>Inspection</h4>
+            <ul class="clin-list">
+              <li>Distension (generalised or localised)</li>
+              <li>Visible peristalsis (gastric — pyloric stenosis; small bowel — obstruction)</li>
+              <li>Umbilicus (inverted/everted)</li>
+              <li>Surgical scars</li>
+              <li>Visible veins (caput medusae)</li>
+              <li>Hernia sites</li>
+            </ul>
+
+            <h4>Palpation — Organs</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Organ</th><th>Normal</th><th>Abnormal</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Liver</strong></td><td>Edge 1–2 cm below RCM in infants (normal)</td><td>&gt;3.5 cm below RCM = hepatomegaly. Smooth (storage), nodular (cirrhosis), tender (hepatitis/CCF)</td></tr>
+                  <tr><td><strong>Spleen</strong></td><td>Not normally palpable</td><td>Tip palpable may be normal in infants. Significant splenomegaly: malaria, portal hypertension, haemolytic anaemia, storage disorders</td></tr>
+                  <tr><td><strong>Kidneys</strong></td><td>Ballottable in thin neonates</td><td>Enlarged: hydronephrosis, PCKD, Wilms' tumour (smooth, firm, non-tender)</td></tr>
+                  <tr><td><strong>Bladder</strong></td><td>Not palpable</td><td>Suprapubic mass = urinary retention or full bladder — catheterise</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h4>Signs</h4>
+            <ul class="clin-list">
+              <li>Shifting dullness and fluid thrill = ascites</li>
+              <li>Bowel sounds — absent = ileus/peritonitis; high-pitched tinkling = obstruction</li>
+              <li>Rectal examination if constipation, intussusception or anorectal pathology suspected</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TOPIC 7: Additional Maneuvers -->
+        <article class="topic-card fade-in" id="additional-maneuvers" data-cat="maneuvers" data-title="additional maneuvers scoliosis DDH hip Barlow Ortolani back genitalia 180 prone">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-exam">Maneuvers</span></div>
+            <h2 class="topic-title">Additional Maneuvers</h2>
+            <p class="topic-intro">Several examination maneuvers are performed as part of a complete pediatric assessment. These are performed after the main system examination.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>180° Examination</h4>
+            <ul class="clin-list">
+              <li>Turn the child over (prone position) to examine: back for scoliosis, kyphosis, sacral dimples, spinal abnormalities</li>
+              <li>Perianal area: fissures, tags, fistulae, soiling</li>
+              <li>Skin: rashes, bruises, marks</li>
+            </ul>
+
+            <h4>Back and Scoliosis</h4>
+            <ul class="clin-list">
+              <li>Ask child to bend forward (Adam's test) — asymmetric rib hump = scoliosis</li>
+              <li>Measure angle with scoliometer if available</li>
+              <li>Inspect for hairy patch, lipoma, or café-au-lait over spine (spinal dysraphism)</li>
+            </ul>
+
+            <h4>Hip Examination (Infants — DDH Screening)</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Test</th><th>Technique</th><th>Positive Finding</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Barlow</strong></td><td>Adduct + posterior pressure</td><td>Hip dislocates (unstable hip present)</td></tr>
+                  <tr><td><strong>Ortolani</strong></td><td>Abduct + anterior lift</td><td>Clunk of relocation (hip was dislocated)</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h4>Genitalia</h4>
+            <ul class="clin-list">
+              <li>Always examine in presence of a chaperone</li>
+              <li>Tanner staging if pubertal assessment indicated</li>
+              <li>Males: testes palpable/descended? Hypospadias? Phimosis?</li>
+              <li>Females: labial fusion, ambiguous genitalia?</li>
+              <li>Always document findings clearly</li>
+            </ul>
+          </div>
+        </article>
+
+      </div><!-- end topics-grid -->
+      <div class="no-results" id="examNoResults" style="display:none">No topics match your search.</div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="index.html" class="logo"><svg class="logo-mark" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="rgba(255,255,255,0.15)"/><path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="18" cy="18" r="2" fill="#22d3ee"/></svg><span class="logo-text"><span class="logo-title">CMH Clinical Methods</span><span class="logo-sub">Pediatrics &amp; Neonatology</span></span></a><p>CMH Multan — Department of Pediatrics.</p></div>
+      <div class="footer-col"><h4>Sections</h4><ul><li><a href="history.html">History Taking</a></li><li><a href="examination.html">Examination</a></li><li><a href="diagnosis.html">Diagnosis</a></li><li><a href="osce.html">OSCE Prep</a></li></ul></div>
+      <div class="footer-col"><h4>Resources</h4><ul><li><a href="neonatal.html">Neonatal</a></li><li><a href="downloads.html">Downloads</a></li></ul></div>
+      <div class="footer-col"><h4>Guidelines</h4><ul><li><a href="https://www.aap.org" target="_blank" rel="noopener">AAP</a></li><li><a href="https://www.nice.org.uk" target="_blank" rel="noopener">NICE</a></li><li><a href="https://www.who.int" target="_blank" rel="noopener">WHO</a></li></ul></div>
+    </div>
+    <div class="footer-disclaimer"><strong style="color:rgba(255,255,255,0.75)">Educational Use Only.</strong> Not for direct clinical decision-making. Verify drug doses from current institutional guidelines.</div>
+    <div class="footer-bottom"><span>© 2026 CMH Multan Pediatrics. Dr. Muhammad Faisal, Consultant Neonatologist &amp; HoD.</span></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script data-pplx-inline-edit>
+(function(){
+  if(window===window.top)return;
+  function inlineAll(orig,clone){
+    if(orig.nodeType!==1)return;
+    try{
+      var cs=getComputedStyle(orig);
+      var t='';
+      for(var i=0;i<cs.length;i++){t+=cs[i]+':'+cs.getPropertyValue(cs[i])+';';}
+      clone.style.cssText=t;
+    }catch(e){}
+    var oc=orig.children,cc=clone.children;
+    for(var j=0;j<oc.length&&j<cc.length;j++){inlineAll(oc[j],cc[j]);}
+  }
+  function stripExternal(clone){
+    var imgs=clone.querySelectorAll('img');
+    for(var i=0;i<imgs.length;i++){
+      var s=imgs[i].getAttribute('src');
+      if(s&&!s.startsWith('data:'))imgs[i].removeAttribute('src');
+    }
+    var all=clone.querySelectorAll('*');
+    for(var i=0;i<all.length;i++){
+      var st=all[i].style.cssText;
+      if(st&&st.indexOf('url(')>=0){
+        all[i].style.cssText=st.replace(/url\(["']?(?!data:)[^)"']*["']?\)/gi,'none');
+      }
+    }
+  }
+  window.addEventListener('message',function(e){
+    if(!e.data||e.data.type!=='INLINE_EDIT_CAPTURE_REQUEST')return;
+    var scrollX=window.scrollX||window.pageXOffset||0;
+    var scrollY=window.scrollY||window.pageYOffset||0;
+    var w=window.innerWidth,h=window.innerHeight;
+    try{
+      var clone=document.documentElement.cloneNode(true);
+      var rm=clone.querySelectorAll('script,link[rel="stylesheet"],style');
+      for(var i=0;i<rm.length;i++){rm[i].remove();}
+      inlineAll(document.documentElement,clone);
+      stripExternal(clone);
+      var html=new XMLSerializer().serializeToString(clone);
+      var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'">'
+        +'<foreignObject width="100%" height="100%">'
+        +'<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+w+'px;height:'+h+'px;overflow:hidden">'
+        +'<div style="transform:translate(-'+scrollX+'px,-'+scrollY+'px);transform-origin:top left">'
+        +html+'</div></div></foreignObject></svg>';
+      var svgUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+      var img=new Image();
+      img.onload=function(){
+        var c=document.createElement('canvas');c.width=w;c.height=h;
+        c.getContext('2d').drawImage(img,0,0);
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:c.toDataURL('image/png'),scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.onerror=function(){
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.src=svgUrl;
+    }catch(err){
+      window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+    }
+  });
+})();
+</script></body>
+</html>

@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CMH Clinical Methods — Pediatric &amp; Neonatal Learning Resource</title>
+  <meta name="description" content="A structured clinical methods learning resource for medical students, residents, and nurses. CMH Multan Department of Pediatrics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/config.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+<!-- SITE HEADER -->
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="logo" aria-label="CMH Clinical Methods Home">
+      <svg class="logo-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <rect width="36" height="36" rx="8" fill="#1e3a5f"/>
+        <path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/>
+        <circle cx="18" cy="18" r="2" fill="#22d3ee"/>
+      </svg>
+      <span class="logo-text">
+        <span class="logo-title">CMH Clinical Methods</span>
+        <span class="logo-sub">Pediatrics &amp; Neonatology · Multan</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html"       class="nav-link active">Home</a>
+      <a href="history.html"     class="nav-link">History</a>
+      <a href="examination.html" class="nav-link">Examination</a>
+      <a href="diagnosis.html"   class="nav-link">Diagnosis</a>
+      <a href="osce.html"        class="nav-link">OSCE Prep</a>
+      <a href="neonatal.html"    class="nav-link">Neonatal</a>
+      <a href="downloads.html"   class="nav-link">Downloads</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <a href="index.html"       class="nav-link">Home</a>
+  <a href="history.html"     class="nav-link">History</a>
+  <a href="examination.html" class="nav-link">Examination</a>
+  <a href="diagnosis.html"   class="nav-link">Diagnosis</a>
+  <a href="osce.html"        class="nav-link">OSCE Prep</a>
+  <a href="neonatal.html"    class="nav-link">Neonatal</a>
+  <a href="downloads.html"   class="nav-link">Downloads</a>
+</nav>
+
+<main class="main-content">
+
+  <!-- ═══════ HERO ═══════ -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="fade-in">
+          <span class="badge badge-primary" style="background:rgba(255,255,255,0.15);color:white;border:1px solid rgba(255,255,255,0.25)">
+            CMH Multan · Dept. of Pediatrics
+          </span>
+        </div>
+        <h1 class="fade-in delay-1">
+          Clinical Methods<br>
+          <span class="hero-accent">Learning Resource</span>
+        </h1>
+        <!-- HERO DESCRIPTION — edit this text -->
+        <p class="fade-in delay-2">
+          A structured clinical learning resource for medical students, residents, and nurses.
+          History taking, clinical examination, diagnosis, OSCE preparation, and neonatal medicine —
+          all in one place.
+        </p>
+        <div class="hero-actions fade-in delay-3">
+          <a href="history.html"     class="btn btn-primary btn-lg">Start with History</a>
+          <a href="osce.html"        class="btn hero-btn-ghost btn-lg">OSCE Prep</a>
+        </div>
+      </div>
+      <div class="hero-cards fade-in delay-2" aria-hidden="true">
+        <div class="hcard">
+          <div class="hcard-icon" style="background:#cff4fc;color:#0e7490">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+          </div>
+          <div><div class="hcard-title">History Taking</div><div class="hcard-sub">Framework + 12 symptom guides</div></div>
+        </div>
+        <div class="hcard">
+          <div class="hcard-icon" style="background:#d1fae5;color:#059669">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12 8v8"/></svg>
+          </div>
+          <div><div class="hcard-title">Clinical Examination</div><div class="hcard-sub">Systems + anthropometry + signs</div></div>
+        </div>
+        <div class="hcard">
+          <div class="hcard-icon" style="background:#fef3c7;color:#b45309">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </div>
+          <div><div class="hcard-title">Diagnosis Framework</div><div class="hcard-sub">Provisional → Differentials → Plan</div></div>
+        </div>
+        <div class="hcard">
+          <div class="hcard-icon" style="background:#ede9fe;color:#7c3aed">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <div><div class="hcard-title">OSCE Prep</div><div class="hcard-sub">Tips, mark schemes, FCPS style</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ STATS BAR ═══════ -->
+  <section class="stats-bar fade-in">
+    <div class="container">
+      <div class="stats-row">
+        <!-- STATS — edit numbers and labels -->
+        <div class="stat-item"><span class="stat-n">7</span><span class="stat-l">Sections</span></div>
+        <div class="stat-div"></div>
+        <div class="stat-item"><span class="stat-n">40+</span><span class="stat-l">Clinical Topics</span></div>
+        <div class="stat-div"></div>
+        <div class="stat-item"><span class="stat-n">12</span><span class="stat-l">Symptom Guides</span></div>
+        <div class="stat-div"></div>
+        <div class="stat-item"><span class="stat-n">100+</span><span class="stat-l">MCQ Questions</span></div>
+        <div class="stat-div"></div>
+        <div class="stat-item"><span class="stat-n">25 yrs</span><span class="stat-l">Clinical Experience</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ SECTION CARDS ═══════ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header centered fade-in">
+        <div class="section-label">Clinical Learning Pathway</div>
+        <h2 class="section-title">Six Structured Sections</h2>
+        <!-- SUBTITLE — edit this -->
+        <p class="section-desc">Follow the clinical reasoning sequence — from taking a history to arriving at a diagnosis. Each section builds on the last.</p>
+      </div>
+
+      <div class="sections-grid">
+
+        <!-- SECTION CARD 1: History -->
+        <a href="history.html" class="sec-card fade-in">
+          <div class="sec-card-icon" style="background:#ede9fe;color:#7c3aed">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+          </div>
+          <div class="sec-card-step">Step 1</div>
+          <h3 class="sec-card-title">History Taking</h3>
+          <p class="sec-card-desc">Complete history framework: presenting complaints, HPI, birth history, nutritional, developmental, family, vaccination, and socioeconomic history. Plus 12 symptom-specific guides.</p>
+          <div class="sec-card-tags">
+            <span class="badge badge-history">History</span>
+            <span class="badge badge-history">Symptom Guides</span>
+          </div>
+          <div class="sec-card-link">Open Section →</div>
+        </a>
+
+        <!-- SECTION CARD 2: Examination -->
+        <a href="examination.html" class="sec-card fade-in delay-1">
+          <div class="sec-card-icon" style="background:#d1fae5;color:#059669">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <div class="sec-card-step">Step 2</div>
+          <h3 class="sec-card-title">Clinical Examination</h3>
+          <p class="sec-card-desc">Systematic examination framework, general inspection, vital signs, anthropometry (weight, height, OFC, Tanner staging), systems examination, and additional maneuvers.</p>
+          <div class="sec-card-tags">
+            <span class="badge badge-exam">Examination</span>
+            <span class="badge badge-exam">Anthropometry</span>
+          </div>
+          <div class="sec-card-link">Open Section →</div>
+        </a>
+
+        <!-- SECTION CARD 3: Diagnosis -->
+        <a href="diagnosis.html" class="sec-card fade-in delay-2">
+          <div class="sec-card-icon" style="background:#fef3c7;color:#b45309">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </div>
+          <div class="sec-card-step">Step 3</div>
+          <h3 class="sec-card-title">Diagnosis</h3>
+          <p class="sec-card-desc">How to formulate a provisional diagnosis, build a differential list, choose investigations logically, and present a structured management plan — the complete diagnostic framework.</p>
+          <div class="sec-card-tags">
+            <span class="badge badge-diagnosis">Provisional Dx</span>
+            <span class="badge badge-diagnosis">Differentials</span>
+          </div>
+          <div class="sec-card-link">Open Section →</div>
+        </a>
+
+        <!-- SECTION CARD 4: OSCE -->
+        <a href="osce.html" class="sec-card fade-in">
+          <div class="sec-card-icon" style="background:var(--brand-primary-light);color:var(--brand-primary)">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <div class="sec-card-step">OSCE</div>
+          <h3 class="sec-card-title">OSCE Prep</h3>
+          <p class="sec-card-desc">Examination secrets, essential topics, mark schemes, short case approach, and FCPS/MRCPCH style MCQ self-assessment. Practical tips from 25 years of clinical teaching.</p>
+          <div class="sec-card-tags">
+            <span class="badge badge-osce">FCPS / MRCPCH</span>
+            <span class="badge badge-osce">MCQ</span>
+          </div>
+          <div class="sec-card-link">Open Section →</div>
+        </a>
+
+        <!-- SECTION CARD 5: Neonatal -->
+        <a href="neonatal.html" class="sec-card fade-in delay-1">
+          <div class="sec-card-icon" style="background:#cff4fc;color:#0e7490">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </div>
+          <div class="sec-card-step">Neonatal</div>
+          <h3 class="sec-card-title">Neonatal Medicine</h3>
+          <p class="sec-card-desc">Newborn examination, NRP algorithm, neonatal jaundice, NICU monitoring, neonatal sepsis, respiratory distress syndrome — evidence-based, LMIC-aware.</p>
+          <div class="sec-card-tags">
+            <span class="badge badge-neonatal">NRP</span>
+            <span class="badge badge-neonatal">NICU</span>
+          </div>
+          <div class="sec-card-link">Open Section →</div>
+        </a>
+
+        <!-- SECTION CARD 6: Downloads -->
+        <a href="downloads.html" class="sec-card fade-in delay-2">
+          <div class="sec-card-icon" style="background:#fee2e2;color:#b91c1c">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          </div>
+          <div class="sec-card-step">Files</div>
+          <h3 class="sec-card-title">Downloads</h3>
+          <p class="sec-card-desc">All original source documents available to download. OSCE checklists, reference cards, and clinical protocols — print and use at the bedside or in OSCE preparation.</p>
+          <div class="sec-card-tags">
+            <span class="badge badge-emergency">Source Docs</span>
+            <span class="badge badge-emergency">Protocols</span>
+          </div>
+          <div class="sec-card-link">Open Section →</div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ HOW TO USE ═══════ -->
+  <section class="section" style="background:var(--color-surface)">
+    <div class="container">
+      <div class="section-header centered fade-in">
+        <div class="section-label">Designed for Learners</div>
+        <h2 class="section-title">How to Use This Resource</h2>
+      </div>
+      <div class="how-grid">
+        <div class="how-step fade-in">
+          <div class="how-num">01</div>
+          <h3>Follow the Clinical Flow</h3>
+          <p>Start with History → Examination → Diagnosis. This mirrors how you work at the bedside or in an OSCE station.</p>
+        </div>
+        <div class="how-step fade-in delay-1">
+          <div class="how-num">02</div>
+          <h3>Expand Any Topic</h3>
+          <p>Every topic is collapsed by default for quick scanning. Click to expand and read the full notes, tables, and clinical lists.</p>
+        </div>
+        <div class="how-step fade-in delay-2">
+          <div class="how-num">03</div>
+          <h3>Search &amp; Filter</h3>
+          <p>Use the search bar on any section page to find a specific topic instantly — no scrolling needed.</p>
+        </div>
+        <div class="how-step fade-in delay-3">
+          <div class="how-num">04</div>
+          <h3>Test Yourself</h3>
+          <p>Head to OSCE Prep and attempt the MCQ quiz. Read every explanation — that's where the real learning happens.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ CTA ═══════ -->
+  <section class="cta-section fade-in">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-text">
+          <h2>Start learning now</h2>
+          <p>Begin with a history framework, or jump straight to OSCE preparation.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="history.html" class="btn btn-lg" style="background:white;color:var(--brand-navy);font-weight:700">History Taking</a>
+          <a href="osce.html"    class="btn btn-lg" style="background:rgba(255,255,255,0.15);color:white;border:1px solid rgba(255,255,255,0.3)">OSCE Prep</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- SITE FOOTER -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <svg class="logo-mark" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="rgba(255,255,255,0.15)"/><path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="18" cy="18" r="2" fill="#22d3ee"/></svg>
+          <span class="logo-text"><span class="logo-title">CMH Clinical Methods</span><span class="logo-sub">Pediatrics &amp; Neonatology</span></span>
+        </a>
+        <p>A structured clinical learning resource for the Department of Pediatrics, Combined Military Hospital, Multan.</p>
+      </div>
+      <div class="footer-col"><h4>Sections</h4><ul>
+        <li><a href="history.html">History Taking</a></li>
+        <li><a href="examination.html">Examination</a></li>
+        <li><a href="diagnosis.html">Diagnosis</a></li>
+        <li><a href="osce.html">OSCE Prep</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Resources</h4><ul>
+        <li><a href="neonatal.html">Neonatal Medicine</a></li>
+        <li><a href="downloads.html">Downloads</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Guidelines</h4><ul>
+        <li><a href="https://www.aap.org" target="_blank" rel="noopener">AAP</a></li>
+        <li><a href="https://www.nice.org.uk" target="_blank" rel="noopener">NICE</a></li>
+        <li><a href="https://www.who.int" target="_blank" rel="noopener">WHO</a></li>
+        <li><a href="https://neopedhub.com" target="_blank" rel="noopener">NeopedHub</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-disclaimer"><strong style="color:rgba(255,255,255,0.75)">Educational Use Only.</strong> This resource is for medical education. Clinical decisions must be made by qualified professionals using current institutional guidelines.</div>
+    <div class="footer-bottom">
+      <span>© 2026 CMH Multan — Department of Pediatrics. Dr. Muhammad Faisal, Consultant Neonatologist &amp; HoD.</span>
+      <span>For education, not clinical decisions.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script data-pplx-inline-edit>
+(function(){
+  if(window===window.top)return;
+  function inlineAll(orig,clone){
+    if(orig.nodeType!==1)return;
+    try{
+      var cs=getComputedStyle(orig);
+      var t='';
+      for(var i=0;i<cs.length;i++){t+=cs[i]+':'+cs.getPropertyValue(cs[i])+';';}
+      clone.style.cssText=t;
+    }catch(e){}
+    var oc=orig.children,cc=clone.children;
+    for(var j=0;j<oc.length&&j<cc.length;j++){inlineAll(oc[j],cc[j]);}
+  }
+  function stripExternal(clone){
+    var imgs=clone.querySelectorAll('img');
+    for(var i=0;i<imgs.length;i++){
+      var s=imgs[i].getAttribute('src');
+      if(s&&!s.startsWith('data:'))imgs[i].removeAttribute('src');
+    }
+    var all=clone.querySelectorAll('*');
+    for(var i=0;i<all.length;i++){
+      var st=all[i].style.cssText;
+      if(st&&st.indexOf('url(')>=0){
+        all[i].style.cssText=st.replace(/url\(["']?(?!data:)[^)"']*["']?\)/gi,'none');
+      }
+    }
+  }
+  window.addEventListener('message',function(e){
+    if(!e.data||e.data.type!=='INLINE_EDIT_CAPTURE_REQUEST')return;
+    var scrollX=window.scrollX||window.pageXOffset||0;
+    var scrollY=window.scrollY||window.pageYOffset||0;
+    var w=window.innerWidth,h=window.innerHeight;
+    try{
+      var clone=document.documentElement.cloneNode(true);
+      var rm=clone.querySelectorAll('script,link[rel="stylesheet"],style');
+      for(var i=0;i<rm.length;i++){rm[i].remove();}
+      inlineAll(document.documentElement,clone);
+      stripExternal(clone);
+      var html=new XMLSerializer().serializeToString(clone);
+      var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'">'
+        +'<foreignObject width="100%" height="100%">'
+        +'<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+w+'px;height:'+h+'px;overflow:hidden">'
+        +'<div style="transform:translate(-'+scrollX+'px,-'+scrollY+'px);transform-origin:top left">'
+        +html+'</div></div></foreignObject></svg>';
+      var svgUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+      var img=new Image();
+      img.onload=function(){
+        var c=document.createElement('canvas');c.width=w;c.height=h;
+        c.getContext('2d').drawImage(img,0,0);
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:c.toDataURL('image/png'),scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.onerror=function(){
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.src=svgUrl;
+    }catch(err){
+      window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+    }
+  });
+})();
+</script></body>
+</html>

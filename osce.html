@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSCE Prep — CMH Clinical Methods</title>
+  <meta name="description" content="Examination secrets, essential topics, mark schemes, and FCPS/MRCPCH style MCQ self-assessment." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/config.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/inner.css" />
+  <style>
+    .step-list { list-style: none; display: flex; flex-direction: column; gap: var(--sp-3); margin-bottom: var(--sp-4); counter-reset: steps; }
+    .step-list li { counter-increment: steps; display: flex; gap: var(--sp-3); padding: var(--sp-3) var(--sp-4); background: var(--color-surface-2); border-radius: var(--r-lg); border: 1px solid var(--color-border); font-size: var(--text-sm); line-height: 1.65; }
+    .step-list li::before { content: counter(steps); display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; min-width: 26px; background: var(--brand-primary); color: white; border-radius: var(--r-full); font-weight: 700; font-size: var(--text-xs); flex-shrink: 0; margin-top: 1px; }
+  </style>
+</head>
+<body>
+
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="#1e3a5f"/><path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="18" cy="18" r="2" fill="#22d3ee"/></svg>
+      <span class="logo-text"><span class="logo-title">CMH Clinical Methods</span><span class="logo-sub">Pediatrics &amp; Neonatology · Multan</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html"       class="nav-link">Home</a>
+      <a href="history.html"     class="nav-link">History</a>
+      <a href="examination.html" class="nav-link">Examination</a>
+      <a href="diagnosis.html"   class="nav-link">Diagnosis</a>
+      <a href="osce.html"        class="nav-link active">OSCE Prep</a>
+      <a href="neonatal.html"    class="nav-link">Neonatal</a>
+      <a href="downloads.html"   class="nav-link">Downloads</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav"><a href="index.html" class="nav-link">Home</a><a href="history.html" class="nav-link">History</a><a href="examination.html" class="nav-link">Examination</a><a href="diagnosis.html" class="nav-link">Diagnosis</a><a href="osce.html" class="nav-link active">OSCE Prep</a><a href="neonatal.html" class="nav-link">Neonatal</a><a href="downloads.html" class="nav-link">Downloads</a></nav>
+
+<main class="main-content">
+
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>OSCE Prep</span></nav>
+      <h1>OSCE Prep</h1>
+      <p>Examination secrets, essential topics, mark schemes, and FCPS/MRCPCH style MCQ self-assessment.</p>
+    </div>
+  </div>
+
+  <section class="section-sm">
+    <div class="container">
+
+      <!-- Toolbar -->
+      <div class="toolbar fade-in">
+        <div class="search-box">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" clip-rule="evenodd"/></svg>
+          <input type="text" class="search-input" id="osceSearch" placeholder="Search topics…" oninput="filterTopics('osceSearch','osceGrid')" />
+        </div>
+        <div class="filter-pills">
+          <button class="pill active" data-group="osceGrid" data-cat="all">All</button>
+          <button class="pill" data-group="osceGrid" data-cat="tips">Tips</button>
+          <button class="pill" data-group="osceGrid" data-cat="marks">Mark Scheme</button>
+          <button class="pill" data-group="osceGrid" data-cat="topics">Essential Topics</button>
+        </div>
+      </div>
+
+      <!-- EDIT CONTENT BELOW -->
+      <div class="topics-grid" id="osceGrid">
+
+        <!-- TOPIC 1: Examination Secrets -->
+        <article class="topic-card open fade-in" id="examination-secrets" data-cat="tips" data-title="OSCE tips secrets examination behaviour short case strategy passing">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-osce">Tips</span></div>
+            <h2 class="topic-title">Examination Secrets &amp; Tips</h2>
+            <p class="topic-intro">From 25 years of clinical teaching and examining — these tips make the difference between passing and failing the OSCE.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="true">
+            Full Notes
+            <svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+          </button>
+          <div class="topic-body">
+            <h4>The Fundamentals</h4>
+            <ul class="clin-list">
+              <li>Understanding of basic principles of basic sciences</li>
+              <li>Knowledge of natural history of diseases</li>
+              <li>Ability to manage emergencies</li>
+              <li>Ability to work up and manage complex and chronic illnesses</li>
+              <li>Appreciation of social, psychosocial and environmental factors</li>
+              <li>Importance of communication skills</li>
+              <li>Awareness of recent developments</li>
+            </ul>
+
+            <h4>OSCE Behaviour Tips</h4>
+            <ul class="clin-list">
+              <li>Dress smartly and professionally</li>
+              <li>Respect examiners — do not argue</li>
+              <li>You may ask the examiner to repeat a question if you don't understand</li>
+              <li>Do not fidget</li>
+              <li>Answer by thinking in classifications first — then fill in specifics</li>
+              <li>You can say that you don't know — better than guessing wrong</li>
+              <li>Guide the examiner towards the areas you know well</li>
+              <li>Do not name conditions you cannot discuss confidently</li>
+              <li>Take time to think before answering — pause rather than ramble</li>
+            </ul>
+
+            <h4>Short Case Strategy</h4>
+            <ol class="step-list">
+              <li>Stand at the foot of the bed — observe generally before approaching</li>
+              <li>State what you see: "I can see a child who appears [age], [well/unwell], [dysmorphic/not dysmorphic], with [notable finding]"</li>
+              <li>Request to examine fully — always ask permission and explain what you're doing</li>
+              <li>Proceed system by system — do not jump to conclusions</li>
+              <li>Present findings clearly: "The most significant positive finding is... The most significant negative finding is... My impression is..."</li>
+            </ol>
+          </div>
+        </article>
+
+        <!-- TOPIC 2: Mark Scheme -->
+        <article class="topic-card fade-in" id="marks-scheme" data-cat="marks" data-title="mark scheme marks distribution clinical examination FCPS MRCPCH short cases scoring">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-osce">Mark Scheme</span></div>
+            <h2 class="topic-title">Clinical Examination Marks Scheme</h2>
+            <p class="topic-intro">Clinical examination is marked out of 100 in most FCPS/MRCPCH formats. Knowing the mark distribution helps you allocate your effort correctly.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>Mark Distribution</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Component</th><th>Marks</th><th>What Examiners Look For</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Clinical Examination Skills</strong></td><td>30</td><td>Observes professional manners; proper and relevant clinical examination; correct methods/technique</td></tr>
+                  <tr><td><strong>Correct findings with logical interpretation and conclusion</strong></td><td>25</td><td>Accurate positive and negative findings; logical synthesis of findings</td></tr>
+                  <tr><td><strong>Justifies diagnosis</strong></td><td>20</td><td>Defends provisional diagnosis with clinical reasoning; addresses differentials</td></tr>
+                  <tr><td><strong>Suggests appropriate investigations and management</strong></td><td>25</td><td>Logical, prioritised, evidence-based plan; correct drugs with doses</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h4>Short Case Topics (Essential)</h4>
+            <ul class="clin-list">
+              <li>Examination of a newborn</li>
+              <li>Malnutrition (marasmus, kwashiorkor, marasmic-kwashiorkor)</li>
+              <li>Rickets</li>
+              <li><strong>Syndromes:</strong> Alagille, Angelman, Di George, Russell-Silver, Noonan, Beckwith-Wiedemann, CHARGE, VACTERL, Cornelia de Lange, Craniosynostosis (Crouzon, Pfeiffer), Ellis van Creveld, Fragile X, Goldenhar, Holt-Oram, Kallmann, Kartagener, Laurence-Moon-Biedl, Pierre Robin, Prader-Willi, Rubinstein-Taybi, Treacher Collins, Williams</li>
+              <li><strong>Respiratory:</strong> asthma, bronchiectasis, cystic fibrosis, pneumonia, pleural effusion, empyema</li>
+              <li><strong>Cardiovascular:</strong> CHD examination</li>
+              <li><strong>Abdominal:</strong> hepatosplenomegaly, ascites, mass</li>
+              <li><strong>Neurological:</strong> cerebral palsy, hypotonia, ataxia</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TOPIC 3: Essential Topics -->
+        <article class="topic-card fade-in" id="essential-topics" data-cat="topics" data-title="essential topics FCPS MRCPCH revision high yield clinical DKA septic shock reading">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-osce">Essential Topics</span></div>
+            <h2 class="topic-title">Essential Topics for FCPS/MRCPCH</h2>
+            <p class="topic-intro">These are the high-yield topics that appear repeatedly in FCPS and MRCPCH examinations. Prioritise these in your revision.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>Clinical Topics</h4>
+            <ul class="clin-list">
+              <li>Growth problems: short stature, failure to thrive, malnutrition</li>
+              <li>Developmental problems: global developmental delay, autism spectrum, cerebral palsy</li>
+              <li>Fevers / infectious diseases — approach to PUO, tropical infections</li>
+              <li>Vaccination schedule and vaccine-preventable diseases</li>
+              <li>Cyanosis — central vs peripheral; congenital heart disease</li>
+              <li>Corticosteroids — indications, complications, tapering</li>
+              <li>Emergencies: DKA, septic shock, status epilepticus, anaphylaxis, croup, bronchiolitis</li>
+              <li>Metabolic emergencies</li>
+              <li>Neonatology (see Neonatal section)</li>
+            </ul>
+
+            <h4>Recommended Reading</h4>
+            <ul class="clin-list">
+              <li>Archives of Disease in Childhood — Annotations and Reviews</li>
+              <li>Recent Advances in Paediatrics (David Harvey)</li>
+              <li>Nelson Textbook of Paediatrics — key chapters</li>
+              <li>NICE guidelines (free online) — NG9 bronchiolitis, NG124 preterm care, NG51 meningitis</li>
+              <li>AAP clinical practice guidelines (aap.org)</li>
+              <li>WHO Pocket Book of Hospital Care for Children (2nd ed.) — free PDF</li>
+            </ul>
+          </div>
+        </article>
+
+      </div><!-- end topics-grid -->
+      <div class="no-results" id="osceNoResults" style="display:none">No topics match your search.</div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="index.html" class="logo"><svg class="logo-mark" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="rgba(255,255,255,0.15)"/><path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="18" cy="18" r="2" fill="#22d3ee"/></svg><span class="logo-text"><span class="logo-title">CMH Clinical Methods</span><span class="logo-sub">Pediatrics &amp; Neonatology</span></span></a><p>CMH Multan — Department of Pediatrics.</p></div>
+      <div class="footer-col"><h4>Sections</h4><ul><li><a href="history.html">History Taking</a></li><li><a href="examination.html">Examination</a></li><li><a href="diagnosis.html">Diagnosis</a></li><li><a href="osce.html">OSCE Prep</a></li></ul></div>
+      <div class="footer-col"><h4>Resources</h4><ul><li><a href="neonatal.html">Neonatal</a></li><li><a href="downloads.html">Downloads</a></li></ul></div>
+      <div class="footer-col"><h4>Guidelines</h4><ul><li><a href="https://www.aap.org" target="_blank" rel="noopener">AAP</a></li><li><a href="https://www.nice.org.uk" target="_blank" rel="noopener">NICE</a></li><li><a href="https://www.who.int" target="_blank" rel="noopener">WHO</a></li></ul></div>
+    </div>
+    <div class="footer-disclaimer"><strong style="color:rgba(255,255,255,0.75)">Educational Use Only.</strong> Not for direct clinical decision-making. Verify drug doses from current institutional guidelines.</div>
+    <div class="footer-bottom"><span>© 2026 CMH Multan Pediatrics. Dr. Muhammad Faisal, Consultant Neonatologist &amp; HoD.</span></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script data-pplx-inline-edit>
+(function(){
+  if(window===window.top)return;
+  function inlineAll(orig,clone){
+    if(orig.nodeType!==1)return;
+    try{
+      var cs=getComputedStyle(orig);
+      var t='';
+      for(var i=0;i<cs.length;i++){t+=cs[i]+':'+cs.getPropertyValue(cs[i])+';';}
+      clone.style.cssText=t;
+    }catch(e){}
+    var oc=orig.children,cc=clone.children;
+    for(var j=0;j<oc.length&&j<cc.length;j++){inlineAll(oc[j],cc[j]);}
+  }
+  function stripExternal(clone){
+    var imgs=clone.querySelectorAll('img');
+    for(var i=0;i<imgs.length;i++){
+      var s=imgs[i].getAttribute('src');
+      if(s&&!s.startsWith('data:'))imgs[i].removeAttribute('src');
+    }
+    var all=clone.querySelectorAll('*');
+    for(var i=0;i<all.length;i++){
+      var st=all[i].style.cssText;
+      if(st&&st.indexOf('url(')>=0){
+        all[i].style.cssText=st.replace(/url\(["']?(?!data:)[^)"']*["']?\)/gi,'none');
+      }
+    }
+  }
+  window.addEventListener('message',function(e){
+    if(!e.data||e.data.type!=='INLINE_EDIT_CAPTURE_REQUEST')return;
+    var scrollX=window.scrollX||window.pageXOffset||0;
+    var scrollY=window.scrollY||window.pageYOffset||0;
+    var w=window.innerWidth,h=window.innerHeight;
+    try{
+      var clone=document.documentElement.cloneNode(true);
+      var rm=clone.querySelectorAll('script,link[rel="stylesheet"],style');
+      for(var i=0;i<rm.length;i++){rm[i].remove();}
+      inlineAll(document.documentElement,clone);
+      stripExternal(clone);
+      var html=new XMLSerializer().serializeToString(clone);
+      var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'">'
+        +'<foreignObject width="100%" height="100%">'
+        +'<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+w+'px;height:'+h+'px;overflow:hidden">'
+        +'<div style="transform:translate(-'+scrollX+'px,-'+scrollY+'px);transform-origin:top left">'
+        +html+'</div></div></foreignObject></svg>';
+      var svgUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+      var img=new Image();
+      img.onload=function(){
+        var c=document.createElement('canvas');c.width=w;c.height=h;
+        c.getContext('2d').drawImage(img,0,0);
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:c.toDataURL('image/png'),scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.onerror=function(){
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.src=svgUrl;
+    }catch(err){
+      window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+    }
+  });
+})();
+</script></body>
+</html>

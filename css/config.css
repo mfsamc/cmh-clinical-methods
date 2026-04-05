@@ -1,0 +1,143 @@
+/* ============================================================
+   CONFIG.CSS — YOUR CUSTOMISATION FILE
+   ============================================================
+   This is the ONLY file you need to edit to rebrand the site.
+   Change colors, fonts, site name display, spacing here.
+   Everything else reads from these variables automatically.
+   ============================================================ */
+
+:root {
+
+  /* ── BRAND COLORS ──────────────────────────────────────────
+     Primary = the main action color (buttons, links, accents)
+     Navy    = headings, hero backgrounds, dark surfaces
+     Change these two and the whole site rebrands instantly.
+  ──────────────────────────────────────────────────────────── */
+  --brand-primary:        #0e7490;   /* teal — main accent */
+  --brand-primary-hover:  #0a5d73;
+  --brand-primary-light:  #cff4fc;
+  --brand-navy:           #1e3a5f;   /* deep navy */
+  --brand-navy-hover:     #162d4a;
+
+  /* ── CATEGORY COLORS ────────────────────────────────────── */
+  --cat-history:     #7c3aed;   /* purple */
+  --cat-exam:        #059669;   /* green  */
+  --cat-diagnosis:   #d97706;   /* amber  */
+  --cat-osce:        #0e7490;   /* teal   */
+  --cat-neonatal:    #0e7490;   /* teal   */
+  --cat-emergency:   #dc2626;   /* red    */
+
+  /* ── TYPOGRAPHY ─────────────────────────────────────────── */
+  --font-display: 'Plus Jakarta Sans', 'Helvetica Neue', sans-serif;
+  --font-body:    'Inter', 'Helvetica Neue', sans-serif;
+
+  /* ── SITE NAME (shown in footer text) ───────────────────── */
+  /* Change the logo SVG in each HTML file's <header> section  */
+
+  /* ── LIGHT MODE SURFACES ────────────────────────────────── */
+  --color-bg:          #f0f4f8;
+  --color-surface:     #ffffff;
+  --color-surface-2:   #f8fafc;
+  --color-border:      #cbd5e1;
+  --color-divider:     #e2e8f0;
+
+  /* ── LIGHT MODE TEXT ────────────────────────────────────── */
+  --color-text:        #0f1e33;
+  --color-text-muted:  #475569;
+  --color-text-faint:  #94a3b8;
+
+  /* ── SEMANTIC ───────────────────────────────────────────── */
+  --color-success:     #15803d;
+  --color-success-bg:  #dcfce7;
+  --color-warning:     #b45309;
+  --color-warning-bg:  #fef3c7;
+  --color-error:       #b91c1c;
+  --color-error-bg:    #fee2e2;
+  --color-info:        #1d4ed8;
+  --color-info-bg:     #dbeafe;
+
+  /* ── TYPE SCALE ─────────────────────────────────────────── */
+  --text-xs:   clamp(0.75rem,  0.7rem  + 0.25vw, 0.875rem);
+  --text-sm:   clamp(0.875rem, 0.8rem  + 0.35vw, 1rem);
+  --text-base: clamp(1rem,     0.95rem + 0.25vw, 1.125rem);
+  --text-lg:   clamp(1.125rem, 1rem    + 0.6vw,  1.375rem);
+  --text-xl:   clamp(1.375rem, 1.1rem  + 1vw,    2rem);
+  --text-2xl:  clamp(1.75rem,  1.2rem  + 2vw,    3rem);
+  --text-hero: clamp(2.25rem,  1.5rem  + 3vw,    3.75rem);
+
+  /* ── SPACING ────────────────────────────────────────────── */
+  --sp-1: 0.25rem;  --sp-2: 0.5rem;   --sp-3: 0.75rem;
+  --sp-4: 1rem;     --sp-5: 1.25rem;  --sp-6: 1.5rem;
+  --sp-8: 2rem;     --sp-10: 2.5rem;  --sp-12: 3rem;
+  --sp-16: 4rem;    --sp-20: 5rem;    --sp-24: 6rem;
+
+  /* ── LAYOUT ─────────────────────────────────────────────── */
+  --width-narrow:  640px;
+  --width-default: 960px;
+  --width-wide:    1200px;
+
+  /* ── RADII ───────────────────────────────────────────────── */
+  --r-sm: 0.375rem;  --r-md: 0.5rem;
+  --r-lg: 0.75rem;   --r-xl: 1rem;
+  --r-2xl: 1.5rem;   --r-full: 9999px;
+
+  /* ── SHADOWS ─────────────────────────────────────────────── */
+  --shadow-sm: 0 1px 3px rgba(15,30,51,0.07), 0 1px 2px rgba(15,30,51,0.04);
+  --shadow-md: 0 4px 12px rgba(15,30,51,0.09), 0 2px 6px rgba(15,30,51,0.05);
+  --shadow-lg: 0 12px 32px rgba(15,30,51,0.13), 0 4px 12px rgba(15,30,51,0.06);
+
+  /* ── TRANSITIONS ─────────────────────────────────────────── */
+  --transition: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ── DARK MODE OVERRIDES ─────────────────────────────────────
+   To adjust dark mode colors, edit values below.
+──────────────────────────────────────────────────────────── */
+[data-theme="dark"] {
+  --color-bg:          #0b1220;
+  --color-surface:     #111827;
+  --color-surface-2:   #1e293b;
+  --color-border:      #253447;
+  --color-divider:     #1e293b;
+  --color-text:        #e2eaf4;
+  --color-text-muted:  #7ea0c0;
+  --color-text-faint:  #4a6580;
+  --brand-primary:        #22d3ee;
+  --brand-primary-hover:  #38e5ff;
+  --brand-primary-light:  #083344;
+  --brand-navy:           #3b82f6;
+  --color-success:     #4ade80;
+  --color-success-bg:  #14532d;
+  --color-warning:     #fbbf24;
+  --color-warning-bg:  #451a03;
+  --color-error:       #f87171;
+  --color-error-bg:    #450a0a;
+  --color-info:        #60a5fa;
+  --color-info-bg:     #1e3a5f;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.4);
+  --shadow-lg: 0 12px 32px rgba(0,0,0,0.5);
+  --cat-history:  #a78bfa;
+  --cat-exam:     #34d399;
+  --cat-diagnosis:#fbbf24;
+  --cat-osce:     #22d3ee;
+  --cat-neonatal: #22d3ee;
+  --cat-emergency:#f87171;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    --color-bg:          #0b1220;
+    --color-surface:     #111827;
+    --color-surface-2:   #1e293b;
+    --color-border:      #253447;
+    --color-divider:     #1e293b;
+    --color-text:        #e2eaf4;
+    --color-text-muted:  #7ea0c0;
+    --color-text-faint:  #4a6580;
+    --brand-primary:        #22d3ee;
+    --brand-primary-hover:  #38e5ff;
+    --brand-primary-light:  #083344;
+    --brand-navy:           #3b82f6;
+  }
+}

@@ -1,0 +1,128 @@
+<!--
+=============================================================
+  _shared.html — REFERENCE FILE (not a webpage)
+  Copy the HEADER and FOOTER blocks into each page.
+  To update navigation sitewide: edit all pages' <header>.
+  To find where: search for "<!-- SITE HEADER -->" in each file.
+=============================================================
+
+HOW TO ADD A NEW NAV LINK:
+1. Copy one <a class="nav-link"> line
+2. Change href and label text
+3. Paste it in all 7 HTML files in the same spot
+=============================================================
+-->
+
+<!-- ═══════════ SITE HEADER — copy into each page ═══════════ -->
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="logo" aria-label="CMH Clinical Methods Home">
+      <!-- LOGO SVG — edit viewBox colors in config.css -->
+      <svg class="logo-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+        <rect width="36" height="36" rx="8" fill="#1e3a5f"/>
+        <path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/>
+        <circle cx="18" cy="18" r="2" fill="#22d3ee"/>
+      </svg>
+      <span class="logo-text">
+        <!-- SITE NAME — edit text here -->
+        <span class="logo-title">CMH Clinical Methods</span>
+        <span class="logo-sub">Pediatrics &amp; Neonatology · Multan</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <!-- NAV LINKS — add/remove links here and in mobile-nav below -->
+      <a href="index.html"       class="nav-link">Home</a>
+      <a href="history.html"     class="nav-link">History</a>
+      <a href="examination.html" class="nav-link">Examination</a>
+      <a href="diagnosis.html"   class="nav-link">Diagnosis</a>
+      <a href="osce.html"        class="nav-link">OSCE Prep</a>
+      <a href="neonatal.html"    class="nav-link">Neonatal</a>
+      <a href="downloads.html"   class="nav-link">Downloads</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <a href="index.html"       class="nav-link">Home</a>
+  <a href="history.html"     class="nav-link">History</a>
+  <a href="examination.html" class="nav-link">Examination</a>
+  <a href="diagnosis.html"   class="nav-link">Diagnosis</a>
+  <a href="osce.html"        class="nav-link">OSCE Prep</a>
+  <a href="neonatal.html"    class="nav-link">Neonatal</a>
+  <a href="downloads.html"   class="nav-link">Downloads</a>
+</nav>
+
+
+<!-- ═══════════ SITE FOOTER — copy into each page ═══════════ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <svg class="logo-mark" viewBox="0 0 36 36" fill="none">
+            <rect width="36" height="36" rx="8" fill="rgba(255,255,255,0.15)"/>
+            <path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/>
+            <circle cx="18" cy="18" r="2" fill="#22d3ee"/>
+          </svg>
+          <span class="logo-text">
+            <span class="logo-title">CMH Clinical Methods</span>
+            <span class="logo-sub">Pediatrics &amp; Neonatology</span>
+          </span>
+        </a>
+        <!-- FOOTER DESCRIPTION — edit this text -->
+        <p>A structured clinical learning resource for the Department of Pediatrics, Combined Military Hospital, Multan.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sections</h4>
+        <ul>
+          <li><a href="history.html">History Taking</a></li>
+          <li><a href="examination.html">Examination</a></li>
+          <li><a href="diagnosis.html">Diagnosis</a></li>
+          <li><a href="osce.html">OSCE Prep</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="neonatal.html">Neonatal Medicine</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Guidelines</h4>
+        <ul>
+          <li><a href="https://www.aap.org" target="_blank" rel="noopener">AAP</a></li>
+          <li><a href="https://www.nice.org.uk" target="_blank" rel="noopener">NICE</a></li>
+          <li><a href="https://www.who.int" target="_blank" rel="noopener">WHO</a></li>
+          <li><a href="https://neopedhub.com" target="_blank" rel="noopener">NeopedHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-disclaimer">
+      <!-- DISCLAIMER — edit if needed -->
+      <strong style="color:rgba(255,255,255,0.75)">Educational Use Only.</strong>
+      This resource is for medical education. Clinical decisions must be made by qualified professionals
+      using current institutional guidelines. Drug doses must be verified before clinical use.
+    </div>
+    <div class="footer-bottom">
+      <!-- COPYRIGHT — edit year/name -->
+      <span>© 2026 CMH Multan — Department of Pediatrics. Dr. Muhammad Faisal, Consultant Neonatologist &amp; HoD.</span>
+      <span>For education, not clinical decisions.</span>
+    </div>
+  </div>
+</footer>

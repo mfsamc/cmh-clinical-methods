@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Downloads — CMH Clinical Methods</title>
+  <meta name="description" content="All source documents, clinical checklists, and reference cards available to download. Print and use at the bedside." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/config.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/inner.css" />
+  <style>
+    /* Download Card Styles */
+    .dl-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--r-xl);
+      padding: var(--sp-5);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-3);
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow var(--transition), border-color var(--transition);
+    }
+    .dl-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--brand-primary);
+    }
+    .dl-card-icon {
+      width: 44px; height: 44px;
+      background: var(--brand-primary-light);
+      border-radius: var(--r-lg);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--brand-primary);
+      flex-shrink: 0;
+    }
+    .dl-card-title {
+      font-family: var(--font-display);
+      font-size: var(--text-base);
+      font-weight: 700;
+      color: var(--color-text);
+      line-height: 1.3;
+      margin: 0;
+    }
+    .dl-card-desc {
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+      line-height: 1.6;
+      flex: 1;
+      margin: 0;
+    }
+    .dl-card-meta {
+      font-size: var(--text-xs);
+      color: var(--color-text-faint);
+    }
+    .dl-card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--sp-3);
+      padding-top: var(--sp-2);
+      border-top: 1px solid var(--color-divider);
+    }
+    .dl-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: var(--sp-4);
+      margin-bottom: var(--sp-12);
+    }
+    .dl-section-header {
+      margin-bottom: var(--sp-6);
+    }
+    .dl-section-header h2 {
+      font-family: var(--font-display);
+      font-size: var(--text-xl);
+      font-weight: 700;
+      color: var(--color-text);
+      letter-spacing: -0.02em;
+      margin-bottom: var(--sp-1);
+    }
+    .dl-section-label {
+      display: inline-flex; align-items: center; gap: var(--sp-2);
+      font-size: var(--text-xs); font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.1em;
+      color: var(--brand-primary); margin-bottom: var(--sp-2);
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="#1e3a5f"/><path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="18" cy="18" r="2" fill="#22d3ee"/></svg>
+      <span class="logo-text"><span class="logo-title">CMH Clinical Methods</span><span class="logo-sub">Pediatrics &amp; Neonatology · Multan</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html"       class="nav-link">Home</a>
+      <a href="history.html"     class="nav-link">History</a>
+      <a href="examination.html" class="nav-link">Examination</a>
+      <a href="diagnosis.html"   class="nav-link">Diagnosis</a>
+      <a href="osce.html"        class="nav-link">OSCE Prep</a>
+      <a href="neonatal.html"    class="nav-link">Neonatal</a>
+      <a href="downloads.html"   class="nav-link active">Downloads</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav"><a href="index.html" class="nav-link">Home</a><a href="history.html" class="nav-link">History</a><a href="examination.html" class="nav-link">Examination</a><a href="diagnosis.html" class="nav-link">Diagnosis</a><a href="osce.html" class="nav-link">OSCE Prep</a><a href="neonatal.html" class="nav-link">Neonatal</a><a href="downloads.html" class="nav-link active">Downloads</a></nav>
+
+<main class="main-content">
+
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Downloads</span></nav>
+      <h1>Downloads</h1>
+      <p>All source documents, clinical checklists, and reference cards available to download. Print and use at the bedside.</p>
+    </div>
+  </div>
+
+  <section class="section-sm">
+    <div class="container">
+
+      <!-- EDIT CONTENT BELOW -->
+
+      <!-- How-to callout -->
+      <div class="callout callout-info" style="margin-bottom:var(--sp-8)">
+        <svg class="callout-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+        <div class="callout-body"><strong>How to Use</strong> Download any file by clicking the button. To add your own PDFs: save them to the <code>/docs/</code> folder, then update the <code>href="docs/filename.pdf"</code> link in this page's HTML. Each download card is clearly labelled for editing.</div>
+      </div>
+
+      <!-- ═══════════════════════════════════
+           SECTION 1: Source Documents
+      ═══════════════════════════════════ -->
+      <div class="dl-section-header">
+        <div class="dl-section-label">
+          <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4z" clip-rule="evenodd"/></svg>
+          From Your Files
+        </div>
+        <h2>Source Documents</h2>
+      </div>
+
+      <div class="dl-grid">
+
+        <!-- Card 1 -->
+        <div class="dl-card">
+          <div class="dl-card-icon">
+            <svg width="22" height="22" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd"/></svg>
+          </div>
+          <h3 class="dl-card-title">History Framework</h3>
+          <p class="dl-card-desc">Complete history taking framework with all 10 domains. Source: A-history.doc</p>
+          <div class="dl-card-footer">
+            <span class="badge badge-history">History</span>
+            <!-- UPDATE href="docs/YOUR-FILE.pdf" when you have the actual PDF -->
+            <a class="btn btn-primary btn-sm" href="docs/placeholder.pdf" download>
+              <svg width="13" height="13" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              Download
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="dl-card">
+          <div class="dl-card-icon">
+            <svg width="22" height="22" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd"/></svg>
+          </div>
+          <h3 class="dl-card-title">Examination Template</h3>
+          <p class="dl-card-desc">General examination template and systematic approach. Source: Examination Template.doc</p>
+          <div class="dl-card-footer">
+            <span class="badge badge-exam">Examination</span>
+            <!-- UPDATE href="docs/YOUR-FILE.pdf" when you have the actual PDF -->
+            <a class="btn btn-primary btn-sm" href="docs/placeholder.pdf" download>
+              <svg width="13" height="13" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              Download
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="dl-card">
+          <div class="dl-card-icon">
+            <svg width="22" height="22" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clip-rule="evenodd"/></svg>
+          </div>
+          <h3 class="dl-card-title">Short Cases Scheme</h3>
+          <p class="dl-card-desc">OSCE short case marking scheme with mark distribution. Source: short cases-Scheme.doc</p>
+          <div class="dl-card-footer">
+            <span class="badge badge-osce">OSCE</span>
+            <!-- UPDATE href="docs/YOUR-FILE.pdf" when you have the actual PDF -->
+            <a class="btn btn-primary btn-sm" href="docs/placeholder.pdf" download>
+              <svg width="13" height="13" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              Download
+            </a>
+          </div>
+        </div>
+
+      </div><!-- end dl-grid section 1 -->
+
+      <!-- ═══════════════════════════════════
+           SECTION 2: Quick Reference Cards
+      ═══════════════════════════════════ -->
+      <div class="dl-section-header">
+        <div class="dl-section-label">
+          <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5 4a3 3 0 00-3 3v6a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3H5zm-1 9v-1h5v2H5a1 1 0 01-1-1zm7 1h4a1 1 0 001-1v-1h-5v2zm0-4h5V8h-5v2zM9 8H4v2h5V8z" clip-rule="evenodd"/></svg>
+          Print &amp; Laminate
+        </div>
+        <h2>Quick Reference Cards</h2>
+      </div>
+
+      <div class="dl-grid">
+
+        <!-- Card 4 -->
+        <div class="dl-card">
+          <div class="dl-card-icon" style="background:#fee2e2;color:#b91c1c;">
+            <svg width="22" height="22" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"/></svg>
+          </div>
+          <h3 class="dl-card-title">NRP Algorithm Card</h3>
+          <p class="dl-card-desc">Pocket-sized NRP 2021 algorithm with drug doses and SpO₂ targets. Laminate-ready.</p>
+          <div class="dl-card-footer">
+            <span class="badge badge-emergency">Emergency</span>
+            <!-- UPDATE href="docs/YOUR-FILE.pdf" when you have the actual PDF -->
+            <a class="btn btn-primary btn-sm" href="docs/placeholder.pdf" download>
+              <svg width="13" height="13" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              Download
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="dl-card">
+          <div class="dl-card-icon" style="background:#cff4fc;color:#0c4a6e;">
+            <svg width="22" height="22" viewBox="0 0 20 20" fill="currentColor"><path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/></svg>
+          </div>
+          <h3 class="dl-card-title">NICU Drug Dose Card</h3>
+          <p class="dl-card-desc">Common NICU medications: caffeine, surfactant, dopamine, ampicillin/gentamicin. Weight-based dosing.</p>
+          <div class="dl-card-footer">
+            <span class="badge badge-neonatal">NICU</span>
+            <!-- UPDATE href="docs/YOUR-FILE.pdf" when you have the actual PDF -->
+            <a class="btn btn-primary btn-sm" href="docs/placeholder.pdf" download>
+              <svg width="13" height="13" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              Download
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="dl-card">
+          <div class="dl-card-icon" style="background:#d1fae5;color:#065f46;">
+            <svg width="22" height="22" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"/></svg>
+          </div>
+          <h3 class="dl-card-title">Normal Values Reference</h3>
+          <p class="dl-card-desc">Age-based normal ranges: HR, RR, BP, temperature, weight, height.</p>
+          <div class="dl-card-footer">
+            <span class="badge badge-exam">Reference</span>
+            <!-- UPDATE href="docs/YOUR-FILE.pdf" when you have the actual PDF -->
+            <a class="btn btn-primary btn-sm" href="docs/placeholder.pdf" download>
+              <svg width="13" height="13" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              Download
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="dl-card">
+          <div class="dl-card-icon" style="background:#fef3c7;color:#78350f;">
+            <svg width="22" height="22" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+          </div>
+          <h3 class="dl-card-title">Phototherapy Threshold Chart</h3>
+          <p class="dl-card-desc">Hour-specific bilirubin threshold chart for phototherapy and exchange transfusion.</p>
+          <div class="dl-card-footer">
+            <span class="badge badge-neonatal">Neonatal</span>
+            <!-- UPDATE href="docs/YOUR-FILE.pdf" when you have the actual PDF -->
+            <a class="btn btn-primary btn-sm" href="docs/placeholder.pdf" download>
+              <svg width="13" height="13" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              Download
+            </a>
+          </div>
+        </div>
+
+      </div><!-- end dl-grid section 2 -->
+
+      <!-- ═══════════════════════════════════
+           SECTION 3: OSCE Checklists
+      ═══════════════════════════════════ -->
+      <div class="dl-section-header">
+        <div class="dl-section-label">
+          <svg width="14" height="14" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/></svg>
+          For Examiners &amp; Students
+        </div>
+        <h2>OSCE Checklists</h2>
+      </div>
+
+      <div class="dl-grid">
+
+        <!-- Card 8 -->
+        <div class="dl-card">
+          <div class="dl-card-icon">
+            <svg width="22" height="22" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6 2a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V7.414A2 2 0 0015.414 6L12 2.586A2 2 0 0010.586 2H6zm2 10a1 1 0 10-2 0v3a1 1 0 102 0v-3zm2-3a1 1 0 011 1v5a1 1 0 11-2 0v-5a1 1 0 011-1zm4-1a1 1 0 10-2 0v7a1 1 0 102 0V8z" clip-rule="evenodd"/></svg>
+          </div>
+          <h3 class="dl-card-title">Newborn Examination OSCE Sheet</h3>
+          <p class="dl-card-desc">Mark sheet for neonatal OSCE station with scoring rubric.</p>
+          <div class="dl-card-footer">
+            <span class="badge badge-osce">OSCE</span>
+            <!-- UPDATE href="docs/YOUR-FILE.pdf" when you have the actual PDF -->
+            <a class="btn btn-primary btn-sm" href="docs/placeholder.pdf" download>
+              <svg width="13" height="13" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              Download
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 9 -->
+        <div class="dl-card">
+          <div class="dl-card-icon">
+            <svg width="22" height="22" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6 2a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V7.414A2 2 0 0015.414 6L12 2.586A2 2 0 0010.586 2H6zm2 10a1 1 0 10-2 0v3a1 1 0 102 0v-3zm2-3a1 1 0 011 1v5a1 1 0 11-2 0v-5a1 1 0 011-1zm4-1a1 1 0 10-2 0v7a1 1 0 102 0V8z" clip-rule="evenodd"/></svg>
+          </div>
+          <h3 class="dl-card-title">Respiratory Examination OSCE Sheet</h3>
+          <p class="dl-card-desc">Structured assessment form for respiratory OSCE station.</p>
+          <div class="dl-card-footer">
+            <span class="badge badge-osce">OSCE</span>
+            <!-- UPDATE href="docs/YOUR-FILE.pdf" when you have the actual PDF -->
+            <a class="btn btn-primary btn-sm" href="docs/placeholder.pdf" download>
+              <svg width="13" height="13" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              Download
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 10 -->
+        <div class="dl-card">
+          <div class="dl-card-icon">
+            <svg width="22" height="22" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6 2a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V7.414A2 2 0 0015.414 6L12 2.586A2 2 0 0010.586 2H6zm2 10a1 1 0 10-2 0v3a1 1 0 102 0v-3zm2-3a1 1 0 011 1v5a1 1 0 11-2 0v-5a1 1 0 011-1zm4-1a1 1 0 10-2 0v7a1 1 0 102 0V8z" clip-rule="evenodd"/></svg>
+          </div>
+          <h3 class="dl-card-title">History Taking OSCE Sheet</h3>
+          <p class="dl-card-desc">Mark scheme for pediatric history station including all domains.</p>
+          <div class="dl-card-footer">
+            <span class="badge badge-osce">OSCE</span>
+            <!-- UPDATE href="docs/YOUR-FILE.pdf" when you have the actual PDF -->
+            <a class="btn btn-primary btn-sm" href="docs/placeholder.pdf" download>
+              <svg width="13" height="13" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              Download
+            </a>
+          </div>
+        </div>
+
+      </div><!-- end dl-grid section 3 -->
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="index.html" class="logo"><svg class="logo-mark" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="rgba(255,255,255,0.15)"/><path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="18" cy="18" r="2" fill="#22d3ee"/></svg><span class="logo-text"><span class="logo-title">CMH Clinical Methods</span><span class="logo-sub">Pediatrics &amp; Neonatology</span></span></a><p>CMH Multan — Department of Pediatrics.</p></div>
+      <div class="footer-col"><h4>Sections</h4><ul><li><a href="history.html">History Taking</a></li><li><a href="examination.html">Examination</a></li><li><a href="diagnosis.html">Diagnosis</a></li><li><a href="osce.html">OSCE Prep</a></li></ul></div>
+      <div class="footer-col"><h4>Resources</h4><ul><li><a href="neonatal.html">Neonatal</a></li><li><a href="downloads.html">Downloads</a></li></ul></div>
+      <div class="footer-col"><h4>Guidelines</h4><ul><li><a href="https://www.aap.org" target="_blank" rel="noopener">AAP</a></li><li><a href="https://www.nice.org.uk" target="_blank" rel="noopener">NICE</a></li><li><a href="https://www.who.int" target="_blank" rel="noopener">WHO</a></li></ul></div>
+    </div>
+    <div class="footer-disclaimer"><strong style="color:rgba(255,255,255,0.75)">Educational Use Only.</strong> Not for direct clinical decision-making. Verify drug doses from current institutional guidelines.</div>
+    <div class="footer-bottom"><span>© 2026 CMH Multan Pediatrics. Dr. Muhammad Faisal, Consultant Neonatologist &amp; HoD.</span></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script data-pplx-inline-edit>
+(function(){
+  if(window===window.top)return;
+  function inlineAll(orig,clone){
+    if(orig.nodeType!==1)return;
+    try{
+      var cs=getComputedStyle(orig);
+      var t='';
+      for(var i=0;i<cs.length;i++){t+=cs[i]+':'+cs.getPropertyValue(cs[i])+';';}
+      clone.style.cssText=t;
+    }catch(e){}
+    var oc=orig.children,cc=clone.children;
+    for(var j=0;j<oc.length&&j<cc.length;j++){inlineAll(oc[j],cc[j]);}
+  }
+  function stripExternal(clone){
+    var imgs=clone.querySelectorAll('img');
+    for(var i=0;i<imgs.length;i++){
+      var s=imgs[i].getAttribute('src');
+      if(s&&!s.startsWith('data:'))imgs[i].removeAttribute('src');
+    }
+    var all=clone.querySelectorAll('*');
+    for(var i=0;i<all.length;i++){
+      var st=all[i].style.cssText;
+      if(st&&st.indexOf('url(')>=0){
+        all[i].style.cssText=st.replace(/url\(["']?(?!data:)[^)"']*["']?\)/gi,'none');
+      }
+    }
+  }
+  window.addEventListener('message',function(e){
+    if(!e.data||e.data.type!=='INLINE_EDIT_CAPTURE_REQUEST')return;
+    var scrollX=window.scrollX||window.pageXOffset||0;
+    var scrollY=window.scrollY||window.pageYOffset||0;
+    var w=window.innerWidth,h=window.innerHeight;
+    try{
+      var clone=document.documentElement.cloneNode(true);
+      var rm=clone.querySelectorAll('script,link[rel="stylesheet"],style');
+      for(var i=0;i<rm.length;i++){rm[i].remove();}
+      inlineAll(document.documentElement,clone);
+      stripExternal(clone);
+      var html=new XMLSerializer().serializeToString(clone);
+      var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'">'
+        +'<foreignObject width="100%" height="100%">'
+        +'<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+w+'px;height:'+h+'px;overflow:hidden">'
+        +'<div style="transform:translate(-'+scrollX+'px,-'+scrollY+'px);transform-origin:top left">'
+        +html+'</div></div></foreignObject></svg>';
+      var svgUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+      var img=new Image();
+      img.onload=function(){
+        var c=document.createElement('canvas');c.width=w;c.height=h;
+        c.getContext('2d').drawImage(img,0,0);
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:c.toDataURL('image/png'),scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.onerror=function(){
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.src=svgUrl;
+    }catch(err){
+      window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+    }
+  });
+})();
+</script></body>
+</html>

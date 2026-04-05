@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neonatal Medicine — CMH Clinical Methods</title>
+  <meta name="description" content="Evidence-based neonatal clinical methods. Newborn examination, NRP, jaundice, NICU monitoring, sepsis, and respiratory distress." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/config.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/inner.css" />
+  <style>
+    .step-list { list-style: none; display: flex; flex-direction: column; gap: var(--sp-3); margin-bottom: var(--sp-4); counter-reset: steps; }
+    .step-list li { counter-increment: steps; display: flex; gap: var(--sp-3); padding: var(--sp-3) var(--sp-4); background: var(--color-surface-2); border-radius: var(--r-lg); border: 1px solid var(--color-border); font-size: var(--text-sm); line-height: 1.65; }
+    .step-list li::before { content: counter(steps); display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; min-width: 26px; background: var(--brand-primary); color: white; border-radius: var(--r-full); font-weight: 700; font-size: var(--text-xs); flex-shrink: 0; margin-top: 1px; }
+  </style>
+</head>
+<body>
+
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="#1e3a5f"/><path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="18" cy="18" r="2" fill="#22d3ee"/></svg>
+      <span class="logo-text"><span class="logo-title">CMH Clinical Methods</span><span class="logo-sub">Pediatrics &amp; Neonatology · Multan</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html"       class="nav-link">Home</a>
+      <a href="history.html"     class="nav-link">History</a>
+      <a href="examination.html" class="nav-link">Examination</a>
+      <a href="diagnosis.html"   class="nav-link">Diagnosis</a>
+      <a href="osce.html"        class="nav-link">OSCE Prep</a>
+      <a href="neonatal.html"    class="nav-link active">Neonatal</a>
+      <a href="downloads.html"   class="nav-link">Downloads</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav"><a href="index.html" class="nav-link">Home</a><a href="history.html" class="nav-link">History</a><a href="examination.html" class="nav-link">Examination</a><a href="diagnosis.html" class="nav-link">Diagnosis</a><a href="osce.html" class="nav-link">OSCE Prep</a><a href="neonatal.html" class="nav-link active">Neonatal</a><a href="downloads.html" class="nav-link">Downloads</a></nav>
+
+<main class="main-content">
+
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>Neonatal Medicine</span></nav>
+      <h1>Neonatal Medicine</h1>
+      <p>Evidence-based neonatal clinical methods. Newborn examination, NRP, jaundice, NICU monitoring, sepsis, and respiratory distress.</p>
+    </div>
+  </div>
+
+  <section class="section-sm">
+    <div class="container">
+
+      <!-- Toolbar -->
+      <div class="toolbar fade-in">
+        <div class="search-box">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" clip-rule="evenodd"/></svg>
+          <input type="text" class="search-input" id="neonSearch" placeholder="Search topics…" oninput="filterTopics('neonSearch','neonGrid')" />
+        </div>
+        <div class="filter-pills">
+          <button class="pill active" data-group="neonGrid" data-cat="all">All</button>
+          <button class="pill" data-group="neonGrid" data-cat="examination">Examination</button>
+          <button class="pill" data-group="neonGrid" data-cat="emergency">Emergency</button>
+          <button class="pill" data-group="neonGrid" data-cat="neonatal">Neonatal</button>
+          <button class="pill" data-group="neonGrid" data-cat="nicu">NICU</button>
+        </div>
+      </div>
+
+      <!-- EDIT CONTENT BELOW -->
+      <div class="topics-grid" id="neonGrid">
+
+        <!-- TOPIC 1: Newborn Examination -->
+        <article class="topic-card open fade-in" id="newborn-examination" data-cat="examination" data-title="newborn examination term preterm routine postnatal head fontanelle DDH hips red reflex">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-neonatal">Examination</span></div>
+            <h2 class="topic-title">Newborn Examination</h2>
+            <p class="topic-intro">Systematic head-to-toe assessment of a term and preterm neonate. The routine examination should be completed within 24 hours of birth and repeated at 6–8 weeks. Always wash hands first and ensure the baby is warm.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="true">
+            Full Notes
+            <svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+          </button>
+          <div class="topic-body">
+            <div class="callout callout-info">
+              <svg class="callout-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+              <div class="callout-body"><strong>Guideline Reference</strong> AAP / NICE CG37 Routine Postnatal Care. WHO Pocket Book of Hospital Care for Children (2nd ed.).</div>
+            </div>
+
+            <h4>1. General Inspection</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Feature</th><th>Normal</th><th>Abnormal / Action</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Colour</strong></td><td>Pink centrally; mild acrocyanosis acceptable &lt;24h</td><td>Central cyanosis → O₂, assess SpO₂</td></tr>
+                  <tr><td><strong>Tone</strong></td><td>Flexed posture; resists extension</td><td>Hypotonia → sepsis, metabolic, neuromuscular</td></tr>
+                  <tr><td><strong>Cry</strong></td><td>Strong, vigorous</td><td>High-pitched → meningitis, IVH; weak → sepsis</td></tr>
+                  <tr><td><strong>Activity</strong></td><td>Alert, responsive to stimuli</td><td>Irritability or lethargy → investigate</td></tr>
+                  <tr><td><strong>Breathing</strong></td><td>Rate 40–60/min; no retractions</td><td>Grunting, flaring, retractions → TTN, RDS, pneumonia</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h4>2. Anthropometry</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Measurement</th><th>Term Normal Range</th><th>Action if Abnormal</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Birth weight</strong></td><td>2.5 – 4.0 kg</td><td>&lt;2.5 kg = LBW; &lt;1.5 kg = VLBW; &lt;1.0 kg = ELBW</td></tr>
+                  <tr><td><strong>Length</strong></td><td>48 – 52 cm</td><td>Plot on WHO growth chart; SGA if &lt;10th centile</td></tr>
+                  <tr><td><strong>OFC</strong></td><td>33 – 37 cm</td><td>Microcephaly &lt;33 cm; macrocephaly &gt;37 cm</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h4>3. Head and Face</h4>
+            <ul class="clin-list">
+              <li><strong>Fontanelles:</strong> Anterior diamond-shaped 2–3 cm. Bulging → raised ICP; sunken → dehydration</li>
+              <li><strong>Sutures:</strong> moulding normal in first 48h. Wide separation → hydrocephalus</li>
+              <li><strong>Eyes:</strong> check red reflex bilaterally — absent → cataract/retinoblastoma</li>
+              <li><strong>Ears:</strong> low-set → renal anomalies, chromosomal syndromes</li>
+              <li><strong>Palate:</strong> inspect AND palpate — submucosal clefts easily missed on inspection alone</li>
+              <li><strong>Jaw:</strong> micrognathia + cleft palate → Pierre Robin sequence (airway risk)</li>
+            </ul>
+
+            <h4>4. Hips — DDH Screening</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Test</th><th>Technique</th><th>Positive</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Barlow</strong></td><td>Adduct + posterior pressure</td><td>Hip dislocates (unstable)</td></tr>
+                  <tr><td><strong>Ortolani</strong></td><td>Abduct + anterior lift</td><td>Clunk = relocation of dislocated hip</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout callout-warning">
+              <svg class="callout-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+              <div class="callout-body"><strong>Pulse Oximetry Screening</strong> Pre-ductal (right hand) and post-ductal (foot) SpO₂ ≥95% at 24h. Difference &gt;3% → screen for CCHD. In LMIC settings, clinical examination remains the primary screening tool when pulse oximetry is unavailable.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- TOPIC 2: NRP -->
+        <article class="topic-card fade-in" id="neonatal-resuscitation-nrp" data-cat="emergency" data-title="NRP neonatal resuscitation algorithm PPV adrenaline epinephrine HIE hypothermia">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-emergency">Emergency</span></div>
+            <h2 class="topic-title">Neonatal Resuscitation — NRP Algorithm</h2>
+            <p class="topic-intro">Most newborns (≈90%) require only routine care. The NRP algorithm guides management of the 10% who need support. Time from birth to first breath is the critical window.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <div class="callout callout-info">
+              <svg class="callout-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+              <div class="callout-body"><strong>Guideline</strong> AAP/AHA NRP 8th Edition (2021). WHO Helping Babies Breathe (HBB) 2nd Edition.</div>
+            </div>
+
+            <h4>Initial Assessment — First 30 Seconds</h4>
+            <ul class="clin-list">
+              <li>Term gestation? Good tone? Breathing or crying?</li>
+              <li><strong>YES to all</strong> → Routine care: dry, stimulate, maintain warmth, delayed cord clamping ≥60 seconds</li>
+              <li><strong>NO to any</strong> → Warm and dry; position airway; stimulate; clear secretions only if obstructed; reassess</li>
+            </ul>
+
+            <h4>NRP Algorithm</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Time</th><th>Action</th><th>Target</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>0–30 s</strong></td><td>Warm, dry, stimulate, position, clear airway if needed</td><td>Assess HR, tone, breathing</td></tr>
+                  <tr><td><strong>30–60 s</strong></td><td>Apnoeic or HR &lt;100: PPV with 21% O₂ (term); 21–30% (preterm)</td><td>HR &gt;100; chest rise visible</td></tr>
+                  <tr><td><strong>60–90 s</strong></td><td>MRSOPA if no chest rise (Mask, Reposition, Suction, Open mouth, Pressure↑, Airway)</td><td>Confirmed chest rise</td></tr>
+                  <tr><td><strong>90 s</strong></td><td>If HR &lt;60 after 30s effective PPV: chest compressions 3:1 ratio</td><td>HR &gt;60</td></tr>
+                  <tr><td><strong>≥3 min</strong></td><td>If HR &lt;60 with compressions: adrenaline IV/UVC 0.01–0.03 mg/kg</td><td>HR &gt;60</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h4>Key Points</h4>
+            <ul class="clin-list">
+              <li>Avoid hyperoxia: titrate O₂ to pre-ductal SpO₂ targets (1 min: 60–65%; 5 min: 80–85%; 10 min: 85–95%)</li>
+              <li><strong>Adrenaline (epinephrine):</strong> IV/UVC preferred — 0.01–0.03 mg/kg of 1:10,000</li>
+              <li><strong>Volume expansion:</strong> 10 mL/kg normal saline IV over 5–10 min if hypovolaemia suspected</li>
+              <li><strong>Therapeutic hypothermia:</strong> for HIE — cool to 33–34°C within 6 hours if criteria met (check LMIC feasibility)</li>
+              <li><strong>Discontinuing resuscitation:</strong> no spontaneous cardiac activity after 20 minutes — discuss with team and family</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TOPIC 3: Neonatal Jaundice -->
+        <article class="topic-card fade-in" id="neonatal-jaundice" data-cat="neonatal" data-title="jaundice phototherapy bilirubin kernicterus exchange transfusion physiological pathological">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-neonatal">Neonatal</span></div>
+            <h2 class="topic-title">Neonatal Jaundice</h2>
+            <p class="topic-intro">Affects ≈60% of term and 80% of preterm neonates. Most is physiological, but severe jaundice causes kernicterus — a preventable neurological emergency. Jaundice before 24 hours is ALWAYS pathological.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <div class="callout callout-info">
+              <svg class="callout-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+              <div class="callout-body"><strong>Guideline</strong> NICE CG98 (updated 2023). AAP Hyperbilirubinemia Clinical Practice Guideline (2022).</div>
+            </div>
+
+            <h4>Physiological vs Pathological</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Feature</th><th>Physiological</th><th>Pathological</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Onset</strong></td><td>&gt;24 hours of age</td><td>&lt;24 hours — ALWAYS pathological</td></tr>
+                  <tr><td><strong>Peak</strong></td><td>Day 3–5 (term), Day 5–7 (preterm)</td><td>Rising &gt;85 µmol/L/day</td></tr>
+                  <tr><td><strong>Duration</strong></td><td>&lt;14 days (term), &lt;21 days (preterm)</td><td>Persistent or worsening</td></tr>
+                  <tr><td><strong>Conjugated bilirubin</strong></td><td>&lt;20% of total</td><td>&gt;20% → conjugated jaundice (biliary atresia — urgent referral)</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h4>Management</h4>
+            <ul class="clin-list">
+              <li>Use hour-specific threshold nomograms (NICE/AAP) — never treat by a fixed number alone</li>
+              <li><strong>Phototherapy:</strong> standard or intensive (irradiance ≥30 µW/cm²/nm). Maximise exposed skin surface. Eye shields.</li>
+              <li><strong>Double-volume exchange transfusion (DVE):</strong> bilirubin at exchange threshold OR acute bilirubin encephalopathy</li>
+              <li><strong>IVIG:</strong> 0.5 mg/kg over 4h for proven haemolytic disease (ABO/Rh HDN) — reduces exchange transfusion need</li>
+            </ul>
+            <div class="callout callout-error">
+              <svg class="callout-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+              <div class="callout-body"><strong>Kernicterus Signs (Acute Bilirubin Encephalopathy)</strong> Phase 1: hypotonia, poor suck, decreased activity. Phase 2: hypertonia, retrocollis/opisthotonus, high-pitched cry. Phase 3: apparent improvement. Immediate exchange transfusion required.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- TOPIC 4: NICU Monitoring -->
+        <article class="topic-card fade-in" id="nicu-monitoring" data-cat="nicu" data-title="NICU monitoring parameters normal ranges heart rate respiratory temperature SpO2 BP glucose caffeine apnoea">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-neonatal">NICU</span></div>
+            <h2 class="topic-title">NICU Monitoring — Normal Parameters</h2>
+            <p class="topic-intro">Understanding normal physiological ranges by gestational age is fundamental to recognising deterioration early in the NICU.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>Core Parameters</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Parameter</th><th>Term Neonate</th><th>Preterm (&lt;32 wks)</th><th>Action if Outside Range</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Heart rate</strong></td><td>100–160 bpm</td><td>120–170 bpm</td><td>&lt;80 or &gt;200: 12-lead ECG, assess clinically</td></tr>
+                  <tr><td><strong>Respiratory rate</strong></td><td>40–60/min</td><td>40–70/min</td><td>Apnoea &gt;20s or with bradycardia: stimulate, consider caffeine</td></tr>
+                  <tr><td><strong>Temperature</strong></td><td>36.5–37.5°C</td><td>36.5–37.5°C (incubator)</td><td>Hypothermia &lt;36.5: rewarm. Fever &gt;38: septic screen</td></tr>
+                  <tr><td><strong>SpO₂ (preterm)</strong></td><td>95–100%</td><td>91–95%</td><td>Targeting &gt;95% in preterm increases ROP and BPD risk</td></tr>
+                  <tr><td><strong>BP (mean)</strong></td><td>45–55 mmHg</td><td>≥ gestational age in weeks</td><td>Hypotension: fluid bolus 10 mL/kg NS then inotropes</td></tr>
+                  <tr><td><strong>Blood glucose</strong></td><td>≥2.6 mmol/L</td><td>≥2.6 mmol/L</td><td>&lt;2.6: feed. &lt;1.5 or symptomatic: IV dextrose 2 mL/kg 10%</td></tr>
+                  <tr><td><strong>pCO₂ (ventilated)</strong></td><td>35–50 mmHg</td><td>40–55 mmHg (permissive)</td><td>Hypocarbia (&lt;35) → vasoconstriction, IVH risk in preterm</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h4>Caffeine Citrate — Apnoea of Prematurity</h4>
+            <ul class="clin-list">
+              <li><strong>Loading dose:</strong> 20 mg/kg caffeine base IV/oral over 30 min</li>
+              <li><strong>Maintenance:</strong> 5–10 mg/kg once daily from 24h post-load</li>
+              <li>Continue until 34–36 weeks corrected age and apnoea-free for 5–7 days</li>
+              <li><strong>Evidence:</strong> CAP trial (Schmidt et al., NEJM 2006) — reduces BPD and improves neurodevelopment</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TOPIC 5: Neonatal Sepsis -->
+        <article class="topic-card fade-in" id="neonatal-sepsis" data-cat="nicu" data-title="neonatal sepsis EOS LOS early onset late onset antibiotics ampicillin gentamicin SEPSIS mnemonic">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-emergency">Emergency</span></div>
+            <h2 class="topic-title">Neonatal Sepsis</h2>
+            <p class="topic-intro">Neonatal sepsis remains a leading cause of mortality in LMICs. Early recognition and prompt antibiotic treatment saves lives. Divide into early-onset (&lt;72 hours, vertical transmission) and late-onset (&gt;72 hours, nosocomial or community).</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>Risk Factors</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Early-Onset Sepsis (EOS)</th><th>Late-Onset Sepsis (LOS)</th></tr></thead>
+                <tbody>
+                  <tr><td>PROM &gt;18 hours</td><td>Prolonged NICU stay</td></tr>
+                  <tr><td>Maternal GBS colonisation</td><td>IV lines / central catheters</td></tr>
+                  <tr><td>Maternal fever / chorioamnionitis</td><td>Parenteral nutrition</td></tr>
+                  <tr><td>Preterm delivery</td><td>Intubation and mechanical ventilation</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h4>Clinical Signs (SEPSIS mnemonic)</h4>
+            <ul class="clin-list">
+              <li><strong>S</strong> — Subtle behavioural changes: lethargy, poor feeding, irritability, temperature instability</li>
+              <li><strong>E</strong> — Evidence of infection: fever (&gt;38°C) OR hypothermia (&lt;36.5°C)</li>
+              <li><strong>P</strong> — Poor perfusion: prolonged CRT &gt;3s, mottled skin, hypotension</li>
+              <li><strong>S</strong> — SpO₂ dropping; respiratory distress; apnoeas</li>
+              <li><strong>I</strong> — Investigations: raised CRP &gt;10, WBC &lt;5 or &gt;20, thrombocytopaenia, neutropenia</li>
+              <li><strong>S</strong> — Shock: tachycardia, poor perfusion, acidosis</li>
+            </ul>
+
+            <h4>Empiric Antibiotic Treatment</h4>
+            <ul class="clin-list">
+              <li><strong>First-line (EOS):</strong> Ampicillin 50 mg/kg/dose 12-hourly IV + Gentamicin 5 mg/kg/dose once daily IV</li>
+              <li>Add Cefotaxime 50 mg/kg/dose 12-hourly if meningitis suspected</li>
+              <li><strong>Duration:</strong> 7–10 days if blood culture positive; 5–7 days if culture negative with clinical improvement</li>
+              <li>Always send: blood culture BEFORE starting antibiotics (do not delay treatment for cultures in sick neonate)</li>
+            </ul>
+            <div class="callout callout-warning">
+              <svg class="callout-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+              <div class="callout-body"><strong>AMR in Pakistan/LMIC Settings</strong> Antimicrobial resistance is high. Local resistance patterns should guide choice when culture results available. Avoid ceftriaxone in jaundiced neonates — competes with bilirubin for albumin binding.</div>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- end topics-grid -->
+      <div class="no-results" id="neonNoResults" style="display:none">No topics match your search.</div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="index.html" class="logo"><svg class="logo-mark" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="rgba(255,255,255,0.15)"/><path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="18" cy="18" r="2" fill="#22d3ee"/></svg><span class="logo-text"><span class="logo-title">CMH Clinical Methods</span><span class="logo-sub">Pediatrics &amp; Neonatology</span></span></a><p>CMH Multan — Department of Pediatrics.</p></div>
+      <div class="footer-col"><h4>Sections</h4><ul><li><a href="history.html">History Taking</a></li><li><a href="examination.html">Examination</a></li><li><a href="diagnosis.html">Diagnosis</a></li><li><a href="osce.html">OSCE Prep</a></li></ul></div>
+      <div class="footer-col"><h4>Resources</h4><ul><li><a href="neonatal.html">Neonatal</a></li><li><a href="downloads.html">Downloads</a></li></ul></div>
+      <div class="footer-col"><h4>Guidelines</h4><ul><li><a href="https://www.aap.org" target="_blank" rel="noopener">AAP</a></li><li><a href="https://www.nice.org.uk" target="_blank" rel="noopener">NICE</a></li><li><a href="https://www.who.int" target="_blank" rel="noopener">WHO</a></li></ul></div>
+    </div>
+    <div class="footer-disclaimer"><strong style="color:rgba(255,255,255,0.75)">Educational Use Only.</strong> Not for direct clinical decision-making. Verify drug doses from current institutional guidelines.</div>
+    <div class="footer-bottom"><span>© 2026 CMH Multan Pediatrics. Dr. Muhammad Faisal, Consultant Neonatologist &amp; HoD.</span></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script data-pplx-inline-edit>
+(function(){
+  if(window===window.top)return;
+  function inlineAll(orig,clone){
+    if(orig.nodeType!==1)return;
+    try{
+      var cs=getComputedStyle(orig);
+      var t='';
+      for(var i=0;i<cs.length;i++){t+=cs[i]+':'+cs.getPropertyValue(cs[i])+';';}
+      clone.style.cssText=t;
+    }catch(e){}
+    var oc=orig.children,cc=clone.children;
+    for(var j=0;j<oc.length&&j<cc.length;j++){inlineAll(oc[j],cc[j]);}
+  }
+  function stripExternal(clone){
+    var imgs=clone.querySelectorAll('img');
+    for(var i=0;i<imgs.length;i++){
+      var s=imgs[i].getAttribute('src');
+      if(s&&!s.startsWith('data:'))imgs[i].removeAttribute('src');
+    }
+    var all=clone.querySelectorAll('*');
+    for(var i=0;i<all.length;i++){
+      var st=all[i].style.cssText;
+      if(st&&st.indexOf('url(')>=0){
+        all[i].style.cssText=st.replace(/url\(["']?(?!data:)[^)"']*["']?\)/gi,'none');
+      }
+    }
+  }
+  window.addEventListener('message',function(e){
+    if(!e.data||e.data.type!=='INLINE_EDIT_CAPTURE_REQUEST')return;
+    var scrollX=window.scrollX||window.pageXOffset||0;
+    var scrollY=window.scrollY||window.pageYOffset||0;
+    var w=window.innerWidth,h=window.innerHeight;
+    try{
+      var clone=document.documentElement.cloneNode(true);
+      var rm=clone.querySelectorAll('script,link[rel="stylesheet"],style');
+      for(var i=0;i<rm.length;i++){rm[i].remove();}
+      inlineAll(document.documentElement,clone);
+      stripExternal(clone);
+      var html=new XMLSerializer().serializeToString(clone);
+      var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'">'
+        +'<foreignObject width="100%" height="100%">'
+        +'<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+w+'px;height:'+h+'px;overflow:hidden">'
+        +'<div style="transform:translate(-'+scrollX+'px,-'+scrollY+'px);transform-origin:top left">'
+        +html+'</div></div></foreignObject></svg>';
+      var svgUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+      var img=new Image();
+      img.onload=function(){
+        var c=document.createElement('canvas');c.width=w;c.height=h;
+        c.getContext('2d').drawImage(img,0,0);
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:c.toDataURL('image/png'),scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.onerror=function(){
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.src=svgUrl;
+    }catch(err){
+      window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+    }
+  });
+})();
+</script></body>
+</html>

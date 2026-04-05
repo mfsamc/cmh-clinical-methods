@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>History Taking — CMH Clinical Methods</title>
+  <meta name="description" content="Complete pediatric history taking framework with symptom-specific guides." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/config.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/inner.css" />
+</head>
+<body>
+
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="#1e3a5f"/><path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="18" cy="18" r="2" fill="#22d3ee"/></svg>
+      <span class="logo-text"><span class="logo-title">CMH Clinical Methods</span><span class="logo-sub">Pediatrics &amp; Neonatology · Multan</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html"       class="nav-link">Home</a>
+      <a href="history.html"     class="nav-link active">History</a>
+      <a href="examination.html" class="nav-link">Examination</a>
+      <a href="diagnosis.html"   class="nav-link">Diagnosis</a>
+      <a href="osce.html"        class="nav-link">OSCE Prep</a>
+      <a href="neonatal.html"    class="nav-link">Neonatal</a>
+      <a href="downloads.html"   class="nav-link">Downloads</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<nav class="mobile-nav"><a href="index.html" class="nav-link">Home</a><a href="history.html" class="nav-link">History</a><a href="examination.html" class="nav-link">Examination</a><a href="diagnosis.html" class="nav-link">Diagnosis</a><a href="osce.html" class="nav-link">OSCE Prep</a><a href="neonatal.html" class="nav-link">Neonatal</a><a href="downloads.html" class="nav-link">Downloads</a></nav>
+
+<main class="main-content">
+
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <nav class="breadcrumb"><a href="index.html">Home</a><span>›</span><span>History Taking</span></nav>
+      <h1>History Taking</h1>
+      <p>The complete pediatric history framework, plus symptom-specific guides for common presentations. The history gives you 70–80% of the diagnosis.</p>
+      <div class="hero-meta">
+        <span class="hero-meta-item"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/></svg> 8 History Domains</span>
+        <span class="hero-meta-item"><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg> 12 Symptom Guides</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="section-sm">
+    <div class="container">
+
+      <!-- Toolbar -->
+      <div class="toolbar fade-in">
+        <div class="search-box">
+          <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" clip-rule="evenodd"/></svg>
+          <input type="text" class="search-input" id="histSearch" placeholder="Search topics…" oninput="filterTopics('histSearch','histGrid')" />
+        </div>
+        <div class="filter-pills">
+          <button class="pill active" data-group="histGrid" data-cat="all">All</button>
+          <button class="pill" data-group="histGrid" data-cat="framework">Framework</button>
+          <button class="pill" data-group="histGrid" data-cat="symptom">Symptom Guides</button>
+        </div>
+      </div>
+
+      <div class="topics-grid" id="histGrid">
+
+        <!-- ════════════════════════════════════
+             HISTORY FRAMEWORK
+             To edit: change text inside <ul> and <table> tags.
+             To add a new point: copy a <li> line and paste below.
+        ════════════════════════════════════ -->
+
+        <!-- TOPIC: Overview of History Structure -->
+        <article class="topic-card open fade-in" data-cat="framework" data-title="history overview structure framework particulars">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-history">Framework</span></div>
+            <h2 class="topic-title">History — Overview &amp; Structure</h2>
+            <p class="topic-intro">A complete pediatric history has 10 domains. Always begin with particulars, then follow this sequence systematically. Never skip sections — what seems irrelevant often isn't.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="true">
+            Full Notes
+            <svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+          </button>
+          <div class="topic-body">
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>#</th><th>History Domain</th><th>Key Points to Cover</th></tr></thead>
+                <tbody>
+                  <!-- EDIT TABLE ROWS BELOW — add/remove <tr> rows as needed -->
+                  <tr><td>1</td><td><strong>Particulars</strong></td><td>Name, age, sex, address, informant, reliability of history</td></tr>
+                  <tr><td>2</td><td><strong>Presenting Complaints</strong></td><td>At time of admission or current OPD visit — in patient's/parent's own words, with duration</td></tr>
+                  <tr><td>3</td><td><strong>History of Present Illness</strong></td><td>Narration from patient/parent; questions for each presenting symptom; systemic enquiry; what has been done (investigations, diagnosis, treatment)</td></tr>
+                  <tr><td>4</td><td><strong>Birth History</strong></td><td>Prenatal (GTPAL, maternal health, movements, prenatal testing); Natal (place, presentation, fetal distress, weight, support); Postnatal (NICU stay, feeding problems)</td></tr>
+                  <tr><td>5</td><td><strong>Nutritional History</strong></td><td>Infant: breast/bottle fed, supplementation, weaning, formula, frequency, amount. Older child: current diet, problems, supplementations</td></tr>
+                  <tr><td>6</td><td><strong>Developmental History</strong></td><td>Present milestones or school performance; at least 4 milestones for the age; any regression</td></tr>
+                  <tr><td>7</td><td><strong>Vaccination History</strong></td><td>Exact immunisations received; special immunisations; EPI Pakistan schedule compliance</td></tr>
+                  <tr><td>8</td><td><strong>Past Medical History</strong></td><td>Previous similar illness; hospitalisations (when, diagnosis, treatment); cardiology — rheumatic fever, infective endocarditis</td></tr>
+                  <tr><td>9</td><td><strong>Family History</strong></td><td>Consanguinity (critical in Pakistan); family history of similar illness; familial/genetic/metabolic disorders; allergy; epilepsy; TB; MI under 50 yrs; family tree</td></tr>
+                  <tr><td>10</td><td><strong>Socioeconomic / Psychosocial History</strong></td><td>Education and occupation of parents; household (space, water supply, waste disposal); financial problems; recreational history; major life events; psychiatric history; support systems</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout callout-warning">
+              <svg class="callout-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+              <div class="callout-body"><strong>Pakistan-Specific</strong> Always ask about consanguinity — Pakistan has one of the highest rates globally (50–60%). Ask about EPI compliance, vitamin D and iron supplementation, use of traditional remedies (ghutti, surma), and boiled drinking water.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- TOPIC: Pain History (SOCRATES) -->
+        <article class="topic-card fade-in" data-cat="symptom" data-title="pain socrates site character severity radiation aggravating relieving">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-history">Symptom Guide</span></div>
+            <h2 class="topic-title">Pain — SOCRATES Framework</h2>
+            <p class="topic-intro">Any pain presenting complaint must be explored systematically using SOCRATES. Applicable to abdominal pain, headache, chest pain, bone pain, and joint pain.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Letter</th><th>Asks About</th><th>Example Questions</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>S</strong></td><td>Site</td><td>Where exactly is the pain? Point to it. Does it stay in one place?</td></tr>
+                  <tr><td><strong>O</strong></td><td>Onset</td><td>When did it start? What were you doing? Sudden or gradual?</td></tr>
+                  <tr><td><strong>C</strong></td><td>Character</td><td>What does it feel like? Sharp, dull, burning, crampy, colicky?</td></tr>
+                  <tr><td><strong>R</strong></td><td>Radiation</td><td>Does it spread anywhere? (e.g. loin → groin → scrotum = renal colic)</td></tr>
+                  <tr><td><strong>A</strong></td><td>Associations</td><td>Vomiting, fever, loose stool, rash, weight loss, dysuria?</td></tr>
+                  <tr><td><strong>T</strong></td><td>Time course</td><td>Constant or intermittent? Getting better, worse, or the same?</td></tr>
+                  <tr><td><strong>E</strong></td><td>Exacerbating / relieving</td><td>What makes it worse? What makes it better? Eating, movement, position?</td></tr>
+                  <tr><td><strong>S</strong></td><td>Severity</td><td>On a scale of 1–10? Does it wake the child from sleep?</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </article>
+
+        <!-- TOPIC: Birth History -->
+        <article class="topic-card fade-in" data-cat="framework" data-title="birth history prenatal natal postnatal gtpal maternal nicu">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-history">Framework</span></div>
+            <h2 class="topic-title">Birth History — Prenatal, Natal &amp; Postnatal</h2>
+            <p class="topic-intro">A detailed birth history is essential in any neonate, infant, or child with developmental delay, neurological problems, or unexplained symptoms. Many adult diseases have their roots in the perinatal period.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>PRENATAL</h4>
+            <ul class="clin-list">
+              <li>Married or not; planned or unplanned pregnancy</li>
+              <li><strong>Mother's age</strong> — extremes of age carry increased risk</li>
+              <li><strong>GTPAL</strong> — Gravida, Term, Preterm, Abortions, Living children</li>
+              <li>Past medical history — cardiopulmonary disorders, familial disease, blood group sensitisation</li>
+              <li>Maternal weight gain during pregnancy</li>
+              <li><strong>Fetal movements:</strong> Decreased → congenital myopathy, neuromuscular disorders. Increased → seizures in utero, placental insufficiency</li>
+              <li>Prenatal testing — amniocentesis, anomaly scan</li>
+              <li>Immune status of the mother (rubella, toxoplasma, CMV, HSV)</li>
+            </ul>
+            <h4>NATAL</h4>
+            <ul class="clin-list">
+              <li><strong>Place of delivery</strong> — hospital (resourceful/under-resourced), home delivery</li>
+              <li>Anaesthesia or sedation used</li>
+              <li><strong>Presentation</strong> — vertex, breech, face, transverse</li>
+              <li>Fetal distress — meconium staining, decelerations</li>
+              <li><strong>Birth weight</strong> and APGAR scores (1 min and 5 min)</li>
+              <li>Resuscitation required at birth — what support was given</li>
+            </ul>
+            <h4>POSTPARTUM (Maternal)</h4>
+            <ul class="clin-list">
+              <li>Maternal fever post-delivery</li>
+              <li>Herpes vesicles (risk of neonatal HSV)</li>
+              <li>Abnormal placenta</li>
+            </ul>
+            <h4>POSTNATAL (Neonatal)</h4>
+            <ul class="clin-list">
+              <li>NICU stay — duration, reason, interventions</li>
+              <li>Feeding problems in the newborn period</li>
+              <li>Jaundice — treatment required?</li>
+              <li>Discharge weight and age</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TOPIC: Developmental History -->
+        <article class="topic-card fade-in" data-cat="framework" data-title="developmental history milestones gross motor fine motor language social school">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-history">Framework</span></div>
+            <h2 class="topic-title">Developmental History</h2>
+            <p class="topic-intro">Always ask for at least 4 developmental milestones for the child's age. The normal range for milestones widens as the child gets older. Ask about school performance in older children.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Domain</th><th>2 months</th><th>6 months</th><th>12 months</th><th>18 months</th><th>2 years</th><th>Red Flag (Refer)</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Gross Motor</strong></td><td>Head control prone</td><td>Sits with support</td><td>Stands holding, cruises</td><td>Walks alone</td><td>Runs, walks up stairs</td><td>Not walking by 18 months</td></tr>
+                  <tr><td><strong>Fine Motor</strong></td><td>Follows to midline</td><td>Reaches, transfers</td><td>Pincer grasp</td><td>Tower of 3–4 bricks</td><td>Tower of 6 bricks</td><td>No pincer by 12 months</td></tr>
+                  <tr><td><strong>Language</strong></td><td>Coos, vocalises</td><td>Babbles, laughs</td><td>Mama/dada specific; 1–2 words</td><td>6–10 words</td><td>2-word phrases; 50+ words</td><td>No words by 18 months</td></tr>
+                  <tr><td><strong>Social</strong></td><td>Social smile by 6 wks</td><td>Recognises parent</td><td>Waves bye-bye; stranger anxiety</td><td>Parallel play; symbolic play</td><td>Interactive play</td><td>No social smile by 3 months</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout callout-info">
+              <svg class="callout-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+              <div class="callout-body"><strong>Developmental Regression</strong> — Always ask specifically: "Has the child lost any skills they previously had?" Regression is always pathological and requires urgent investigation (metabolic, neurological, or psychosocial causes).</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- TOPIC: Systemic Enquiry -->
+        <article class="topic-card fade-in" data-cat="framework" data-title="systemic enquiry systems review cardiovascular respiratory GI neuro">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-history">Framework</span></div>
+            <h2 class="topic-title">Systemic Enquiry</h2>
+            <p class="topic-intro">A brief screen of each body system not covered in the HPI. Performed at the end of the history. Often reveals additional diagnoses or complications the family did not think to mention.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>General</h4>
+            <ul class="clin-list"><li>Growth and development: weight change, failure to thrive</li><li>Sweating, night sweats, chills, fever</li><li>Fatigue, weakness</li><li>Irritability, insomnia, behavioural change</li><li>Funny turns, halitosis</li></ul>
+            <h4>Cardiovascular</h4>
+            <ul class="clin-list"><li>Breathlessness / sweating / takes longer to feed (infants)</li><li>Palpitation, oedema</li><li>Cyanosis / squatting</li><li>Chest pain, hypertension, syncope</li><li>Pallor, recurrent infections, lymphadenopathy, bleeding/bruising</li></ul>
+            <h4>Respiratory</h4>
+            <ul class="clin-list"><li>Cough, sputum, haemoptysis</li><li>Breathlessness, wheeze</li><li>Chest pain</li></ul>
+            <h4>Gastrointestinal</h4>
+            <ul class="clin-list"><li>Nausea, vomiting, haematemesis</li><li>Abdominal pain, distension, mass</li><li>Diarrhoea, constipation, blood/mucus in stool</li><li>Jaundice, change in stool/urine colour</li></ul>
+            <h4>Genitourinary</h4>
+            <ul class="clin-list"><li>Dysuria, frequency, haematuria</li><li>Polyuria, polydipsia</li><li>Enuresis (primary/secondary)</li></ul>
+            <h4>Neurological</h4>
+            <ul class="clin-list"><li>Headache, seizures, loss of consciousness</li><li>Developmental regression</li><li>Weakness, ataxia, tremor</li><li>Vision/hearing problems</li></ul>
+          </div>
+        </article>
+
+        <!-- TOPIC: Vomiting -->
+        <article class="topic-card fade-in" data-cat="symptom" data-title="vomiting regurgitation rumination haematemesis bilious projectile pyloric">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-history">Symptom Guide</span></div>
+            <h2 class="topic-title">Vomiting — History &amp; Differential Approach</h2>
+            <p class="topic-intro">First differentiate vomiting from regurgitation (effortless, no distress) and rumination. Then characterise the vomiting by pattern — this directs the differential diagnosis immediately.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>Characterise the Vomiting</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Pattern</th><th>Key Differentials</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Projectile, non-bilious</strong></td><td>Pyloric stenosis (2–8 weeks, hungry after vomiting)</td></tr>
+                  <tr><td><strong>Bilious</strong></td><td>Always surgical — intestinal obstruction (malrotation, atresia, volvulus)</td></tr>
+                  <tr><td><strong>With cough</strong></td><td>Pertussis, post-tussive vomiting, GOR</td></tr>
+                  <tr><td><strong>Cyclical</strong></td><td>Cyclical vomiting syndrome, migraine equivalent, metabolic disorder</td></tr>
+                  <tr><td><strong>CNS (worse in morning)</strong></td><td>Raised ICP, brain tumour, vestibular neuronitis</td></tr>
+                  <tr><td><strong>Associated with meals</strong></td><td>GOR, peptic ulcer, cow's milk protein allergy, bulimia (immediately after meals)</td></tr>
+                  <tr><td><strong>Haematemesis</strong></td><td>Oesophageal varices, peptic ulcer, swallowed blood (neonate)</td></tr>
+                  <tr><td><strong>Neonatal</strong></td><td>Systemic infection, metabolic disorder, pyloric stenosis, intestinal obstruction</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <h4>Key Associated Questions</h4>
+            <ul class="clin-list">
+              <li>Fever → systemic infection, meningitis, DKA</li>
+              <li>Constipation → Hirschsprung's, obstruction</li>
+              <li>Diarrhoea → gastroenteritis, giardiasis</li>
+              <li>Abdominal pain, distension → obstruction, intussusception</li>
+              <li>Weight loss, chronic → malabsorption, coeliac, Crohn's</li>
+              <li>Renal failure — uraemic vomiting</li>
+              <li>Pregnancy (adolescent) — always consider</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TOPIC: Headache -->
+        <article class="topic-card fade-in" data-cat="symptom" data-title="headache migraine raised ICP brain tumour hypertension recurrent chronic">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-history">Symptom Guide</span></div>
+            <h2 class="topic-title">Headache</h2>
+            <p class="topic-intro">Recurrent/chronic headache in children has a limited differential. Migraine is the commonest. Always screen for raised ICP — night/morning waking headache, progressive worsening, vomiting without nausea, and neurological signs are red flags.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>Differential Diagnosis</h4>
+            <ul class="clin-list">
+              <li><strong>Migraine:</strong> Recurrent, episodic, often unilateral, photophobia, nausea, family history. Abdominal migraine is common in children.</li>
+              <li><strong>Raised ICP / Brain tumour / Benign intracranial hypertension:</strong> Morning headache, wakes from sleep, progressive, papilloedema, vomiting without nausea, cranial nerve palsies</li>
+              <li><strong>Hypertension:</strong> Always check BP in all children with headache — renal disease, coarctation</li>
+              <li><strong>Chronic sinus infection:</strong> Not before 7–8 years of life (sinuses not developed)</li>
+              <li><strong>Lead poisoning:</strong> History of pica, exposure to lead paint</li>
+              <li><strong>Basilar impression / Klippel-Feil:</strong> Short neck, cranial nerve palsy, nystagmus, ataxia or spasticity</li>
+              <li><strong>Uncorrected refractive errors / Glaucoma:</strong> Frontal headache worse with reading</li>
+            </ul>
+            <h4>Red Flags — Urgent Referral</h4>
+            <ul class="clin-list">
+              <li>Wakes from sleep</li>
+              <li>Morning vomiting without nausea</li>
+              <li>Progressive worsening over weeks</li>
+              <li>Neurological signs (papilloedema, ataxia, diplopia)</li>
+              <li>Age &lt;5 years with recurrent headache</li>
+              <li>Change in behaviour, school performance, or personality</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TOPIC: Excessive Crying -->
+        <article class="topic-card fade-in" data-cat="symptom" data-title="excessive crying colic infant pathological intussusception otitis hernia">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-history">Symptom Guide</span></div>
+            <h2 class="topic-title">Excessive Crying in Infants</h2>
+            <p class="topic-intro">Distinguish physical/normal crying from pathological excessive crying. The key red flags are sudden onset of inconsolable crying, fever, bilious vomiting, abdominal distension, or haematochezia — these require urgent evaluation.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>Causes of Excessive Crying</h4>
+            <div class="two-col">
+              <div>
+                <h5>Pathological (must exclude)</h5>
+                <ul class="clin-list">
+                  <li><strong>Intestinal obstruction</strong> — bilious vomiting, distension</li>
+                  <li><strong>Intussusception</strong> — episodic drawing up of knees, red-currant jelly stool</li>
+                  <li><strong>Strangulated hernia</strong> — examine groin</li>
+                  <li><strong>Peritoneal infection</strong></li>
+                  <li><strong>Otitis media</strong> — fever, ear tugging</li>
+                  <li><strong>Pyelonephritis / UTI</strong></li>
+                  <li><strong>NAI (non-accidental injury)</strong> — if no cause found</li>
+                  <li>Corneal abrasion, hair tourniquet on digit/penis</li>
+                </ul>
+              </div>
+              <div>
+                <h5>Colic / Non-pathological</h5>
+                <ul class="clin-list">
+                  <li>Diagnosis of exclusion — no organic cause found</li>
+                  <li>Peak at 6 weeks, resolves by 3–4 months</li>
+                  <li>Evening predominance ("3-6-3 rule")</li>
+                  <li>Thriving, gaining weight appropriately</li>
+                  <li>Normal examination</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- TOPIC: Family History -->
+        <article class="topic-card fade-in" data-cat="framework" data-title="family history consanguinity genetic pedigree familial">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-history">Framework</span></div>
+            <h2 class="topic-title">Family History &amp; Pedigree</h2>
+            <p class="topic-intro">Family history is especially important in Pakistan where consanguineous marriage is common. A pedigree diagram should be drawn for any child with suspected genetic, metabolic, or familial disease.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>Key Questions</h4>
+            <ul class="clin-list">
+              <li><strong>Consanguinity</strong> — are the parents related? First cousins? (doubles risk of autosomal recessive conditions)</li>
+              <li>Family history of <strong>similar illness</strong> in siblings or cousins</li>
+              <li>Known familial/genetic/metabolic disorder in the family</li>
+              <li>Allergy — atopy, asthma, eczema, food allergy</li>
+              <li>Epilepsy or febrile convulsions</li>
+              <li>Family history of headaches (migraine)</li>
+              <li>MI under 50 years (familial hypercholesterolaemia, premature atherosclerosis)</li>
+              <li>Infectious disorders / Tuberculosis</li>
+              <li>Schooling — siblings' academic performance (if global developmental delay)</li>
+            </ul>
+            <h4>Pedigree Symbols</h4>
+            <ul class="clin-list">
+              <li>□ = male; ○ = female; ■ / ● = affected</li>
+              <li>Double line between couple = consanguineous</li>
+              <li>Arrow = proband (the patient)</li>
+              <li>Draw at least 3 generations for genetic workup</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- TOPIC: Nutritional History -->
+        <article class="topic-card fade-in" data-cat="framework" data-title="nutritional history feeding breast bottle formula weaning diet supplementation">
+          <div class="topic-head">
+            <div class="topic-head-top"><span class="badge badge-history">Framework</span></div>
+            <h2 class="topic-title">Nutritional History</h2>
+            <p class="topic-intro">Nutritional history is critical in all infants and young children. Iron deficiency, vitamin D deficiency, and protein-energy malnutrition are common in Pakistan. Ask in detail — a 24-hour diet recall is useful in older children.</p>
+          </div>
+          <button class="topic-toggle" onclick="toggleTopic(this)" aria-expanded="false">Full Notes<svg class="toggle-icon" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"/></svg></button>
+          <div class="topic-body">
+            <h4>Infant (0–12 months)</h4>
+            <ul class="clin-list">
+              <li><strong>Breastfed or bottle-fed?</strong></li>
+              <li>If breastfed: exclusive? frequency? duration? maternal diet? any supplementation?</li>
+              <li>If bottle-fed: which formula? How prepared (dilution)? Volume and frequency?</li>
+              <li><strong>Supplementation:</strong> Vitamin D, iron, ghutti (traditional) — what and when started?</li>
+              <li><strong>Weaning:</strong> When started (WHO recommends 6 months)? What foods? Any problems (allergy, refusal, constipation)?</li>
+            </ul>
+            <h4>Older Child</h4>
+            <ul class="clin-list">
+              <li>Current diet — 24-hour dietary recall (breakfast, lunch, dinner, snacks)</li>
+              <li>Variety — vegetables, fruit, protein, dairy</li>
+              <li>Supplementations — vitamin D, iron, zinc</li>
+              <li>Problems — food refusal, selective eating, pica, food allergies</li>
+              <li>Sun exposure (vitamin D synthesis)</li>
+            </ul>
+          </div>
+        </article>
+
+      </div><!-- end topics-grid -->
+      <div class="no-results" id="histNoResults" style="display:none">No topics match your search.</div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="index.html" class="logo"><svg class="logo-mark" viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="8" fill="rgba(255,255,255,0.15)"/><path d="M18 7v22M7 18h22" stroke="white" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="18" r="5" fill="none" stroke="#22d3ee" stroke-width="2.5"/><circle cx="18" cy="18" r="2" fill="#22d3ee"/></svg><span class="logo-text"><span class="logo-title">CMH Clinical Methods</span><span class="logo-sub">Pediatrics &amp; Neonatology</span></span></a><p>CMH Multan — Department of Pediatrics.</p></div>
+      <div class="footer-col"><h4>Sections</h4><ul><li><a href="history.html">History Taking</a></li><li><a href="examination.html">Examination</a></li><li><a href="diagnosis.html">Diagnosis</a></li><li><a href="osce.html">OSCE Prep</a></li></ul></div>
+      <div class="footer-col"><h4>Resources</h4><ul><li><a href="neonatal.html">Neonatal</a></li><li><a href="downloads.html">Downloads</a></li></ul></div>
+      <div class="footer-col"><h4>Guidelines</h4><ul><li><a href="https://www.aap.org" target="_blank" rel="noopener">AAP</a></li><li><a href="https://www.nice.org.uk" target="_blank" rel="noopener">NICE</a></li><li><a href="https://www.who.int" target="_blank" rel="noopener">WHO</a></li></ul></div>
+    </div>
+    <div class="footer-disclaimer"><strong style="color:rgba(255,255,255,0.75)">Educational Use Only.</strong> Not for direct clinical decision-making. Verify drug doses from current institutional guidelines.</div>
+    <div class="footer-bottom"><span>© 2026 CMH Multan Pediatrics. Dr. Muhammad Faisal, Consultant Neonatologist &amp; HoD.</span></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script data-pplx-inline-edit>
+(function(){
+  if(window===window.top)return;
+  function inlineAll(orig,clone){
+    if(orig.nodeType!==1)return;
+    try{
+      var cs=getComputedStyle(orig);
+      var t='';
+      for(var i=0;i<cs.length;i++){t+=cs[i]+':'+cs.getPropertyValue(cs[i])+';';}
+      clone.style.cssText=t;
+    }catch(e){}
+    var oc=orig.children,cc=clone.children;
+    for(var j=0;j<oc.length&&j<cc.length;j++){inlineAll(oc[j],cc[j]);}
+  }
+  function stripExternal(clone){
+    var imgs=clone.querySelectorAll('img');
+    for(var i=0;i<imgs.length;i++){
+      var s=imgs[i].getAttribute('src');
+      if(s&&!s.startsWith('data:'))imgs[i].removeAttribute('src');
+    }
+    var all=clone.querySelectorAll('*');
+    for(var i=0;i<all.length;i++){
+      var st=all[i].style.cssText;
+      if(st&&st.indexOf('url(')>=0){
+        all[i].style.cssText=st.replace(/url\(["']?(?!data:)[^)"']*["']?\)/gi,'none');
+      }
+    }
+  }
+  window.addEventListener('message',function(e){
+    if(!e.data||e.data.type!=='INLINE_EDIT_CAPTURE_REQUEST')return;
+    var scrollX=window.scrollX||window.pageXOffset||0;
+    var scrollY=window.scrollY||window.pageYOffset||0;
+    var w=window.innerWidth,h=window.innerHeight;
+    try{
+      var clone=document.documentElement.cloneNode(true);
+      var rm=clone.querySelectorAll('script,link[rel="stylesheet"],style');
+      for(var i=0;i<rm.length;i++){rm[i].remove();}
+      inlineAll(document.documentElement,clone);
+      stripExternal(clone);
+      var html=new XMLSerializer().serializeToString(clone);
+      var svg='<svg xmlns="http://www.w3.org/2000/svg" width="'+w+'" height="'+h+'">'
+        +'<foreignObject width="100%" height="100%">'
+        +'<div xmlns="http://www.w3.org/1999/xhtml" style="width:'+w+'px;height:'+h+'px;overflow:hidden">'
+        +'<div style="transform:translate(-'+scrollX+'px,-'+scrollY+'px);transform-origin:top left">'
+        +html+'</div></div></foreignObject></svg>';
+      var svgUrl='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+      var img=new Image();
+      img.onload=function(){
+        var c=document.createElement('canvas');c.width=w;c.height=h;
+        c.getContext('2d').drawImage(img,0,0);
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:c.toDataURL('image/png'),scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.onerror=function(){
+        window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+      };
+      img.src=svgUrl;
+    }catch(err){
+      window.parent.postMessage({type:'INLINE_EDIT_SCREENSHOT_RESULT',dataUrl:null,scrollX:scrollX,scrollY:scrollY},'*');
+    }
+  });
+})();
+</script></body>
+</html>
